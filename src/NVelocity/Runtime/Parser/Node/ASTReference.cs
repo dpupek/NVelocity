@@ -2,6 +2,7 @@ namespace NVelocity.Runtime.Parser.Node
 {
 	using System;
 	using System.Collections;
+	using System.Globalization;
 	using System.IO;
 	using System.Reflection;
 	using System.Text;
@@ -250,12 +251,29 @@ namespace NVelocity.Runtime.Parser.Node
 				StringBuilder b = new StringBuilder();
 				b.Append(escPrefix);
 				b.Append(morePrefix);
-				b.Append(value);
+				b.Append(FormatLegacyValue(value));
 
 				writer.Write(b);
 
 				return true;
 			}
+		}
+
+		private static Object FormatLegacyValue(Object value)
+		{
+			// .NET Core 3.0 changed the default floating-point ToString()
+			// representation to the shortest round-trippable form. NVelocity's
+			// established template output came from the earlier G15/G7 defaults.
+			if (value is Double)
+			{
+				return ((Double) value).ToString("G15", CultureInfo.CurrentCulture);
+			}
+			if (value is Single)
+			{
+				return ((Single) value).ToString("G7", CultureInfo.CurrentCulture);
+			}
+
+			return value;
 		}
 
 		/// <summary>   

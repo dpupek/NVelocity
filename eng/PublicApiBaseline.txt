@@ -1,0 +1,1551 @@
+member Commons.Collections.CollectionsUtil :: ctor ()
+member Commons.Collections.CollectionsUtil :: method static System.Object PutElement(System.Collections.IDictionary hashTable,System.Object key,System.Object newValue)
+member Commons.Collections.ExtendedProperties :: ctor ()
+member Commons.Collections.ExtendedProperties :: ctor (System.String file)
+member Commons.Collections.ExtendedProperties :: ctor (System.String file,System.String defaultFile)
+member Commons.Collections.ExtendedProperties :: method Commons.Collections.ExtendedProperties Subset(System.String prefix)
+member Commons.Collections.ExtendedProperties :: method System.Boolean GetBoolean(System.String key)
+member Commons.Collections.ExtendedProperties :: method System.Boolean GetBoolean(System.String key,System.Boolean defaultValue)
+member Commons.Collections.ExtendedProperties :: method System.Boolean IsInitialized()
+member Commons.Collections.ExtendedProperties :: method System.Byte GetByte(System.String key,System.Byte defaultValue)
+member Commons.Collections.ExtendedProperties :: method System.Collections.ArrayList GetVector(System.String key)
+member Commons.Collections.ExtendedProperties :: method System.Collections.ArrayList GetVector(System.String key,System.Collections.ArrayList defaultValue)
+member Commons.Collections.ExtendedProperties :: method System.Collections.Generic.List<System.String> GetStringList(System.String key)
+member Commons.Collections.ExtendedProperties :: method System.Collections.Hashtable GetProperties(System.String key)
+member Commons.Collections.ExtendedProperties :: method System.Collections.Hashtable GetProperties(System.String key,System.Collections.Hashtable defaultProps)
+member Commons.Collections.ExtendedProperties :: method System.Collections.IEnumerable GetKeys(System.String prefix)
+member Commons.Collections.ExtendedProperties :: method System.Double GetDouble(System.String key)
+member Commons.Collections.ExtendedProperties :: method System.Double GetDouble(System.String key,System.Double defaultValue)
+member Commons.Collections.ExtendedProperties :: method System.Int32 GetInt(System.String name)
+member Commons.Collections.ExtendedProperties :: method System.Int32 GetInt(System.String name,System.Int32 def)
+member Commons.Collections.ExtendedProperties :: method System.Int32 GetInteger(System.String key)
+member Commons.Collections.ExtendedProperties :: method System.Int32 GetInteger(System.String key,System.Int32 defaultValue)
+member Commons.Collections.ExtendedProperties :: method System.Int64 GetLong(System.String key)
+member Commons.Collections.ExtendedProperties :: method System.Int64 GetLong(System.String key,System.Int64 defaultValue)
+member Commons.Collections.ExtendedProperties :: method System.Object GetProperty(System.String key)
+member Commons.Collections.ExtendedProperties :: method System.SByte GetByte(System.String key)
+member Commons.Collections.ExtendedProperties :: method System.SByte GetByte(System.String key,System.SByte defaultValue)
+member Commons.Collections.ExtendedProperties :: method System.Single GetFloat(System.String key)
+member Commons.Collections.ExtendedProperties :: method System.Single GetFloat(System.String key,System.Single defaultValue)
+member Commons.Collections.ExtendedProperties :: method System.String GetString(System.String key)
+member Commons.Collections.ExtendedProperties :: method System.String GetString(System.String key,System.String defaultValue)
+member Commons.Collections.ExtendedProperties :: method System.String TestBoolean(System.String value)
+member Commons.Collections.ExtendedProperties :: method System.String[] GetStringArray(System.String key)
+member Commons.Collections.ExtendedProperties :: method System.Void AddProperty(System.String key,System.Object token)
+member Commons.Collections.ExtendedProperties :: method System.Void ClearProperty(System.String key)
+member Commons.Collections.ExtendedProperties :: method System.Void Combine(Commons.Collections.ExtendedProperties c)
+member Commons.Collections.ExtendedProperties :: method System.Void Load(System.IO.Stream input)
+member Commons.Collections.ExtendedProperties :: method System.Void Load(System.IO.Stream input,System.String encoding)
+member Commons.Collections.ExtendedProperties :: method System.Void Save(System.IO.TextWriter output,System.String Header)
+member Commons.Collections.ExtendedProperties :: method System.Void SetProperty(System.String key,System.Object value)
+member Commons.Collections.ExtendedProperties :: method static Commons.Collections.ExtendedProperties ConvertProperties(Commons.Collections.ExtendedProperties p)
+member Commons.Collections.ExtendedProperties :: method virtual System.String ToString()
+member Commons.Collections.ExtendedProperties :: property System.Collections.IEnumerable Keys {get;}
+member Commons.Collections.ExtendedProperties :: property System.String Include {get;set;}
+member Commons.Collections.IOrderedDictionary :: method abstract System.Void Insert(System.Int32 index,System.Object key,System.Object value)
+member Commons.Collections.IOrderedDictionary :: method abstract System.Void RemoveAt(System.Int32 index)
+member Commons.Collections.KeyedListEnumerator :: method System.Boolean MoveNext()
+member Commons.Collections.KeyedListEnumerator :: method System.Void Reset()
+member Commons.Collections.KeyedListEnumerator :: property System.Collections.DictionaryEntry Entry {get;}
+member Commons.Collections.KeyedListEnumerator :: property System.Object Current {get;}
+member Commons.Collections.KeyedListEnumerator :: property System.Object Key {get;}
+member Commons.Collections.KeyedListEnumerator :: property System.Object Value {get;}
+member Commons.Collections.LRUMap :: ctor ()
+member Commons.Collections.LRUMap :: ctor (System.Int32 maxSize)
+member Commons.Collections.LRUMap :: method System.Void AddAll(System.Collections.IDictionary dictionary)
+member Commons.Collections.LRUMap :: method static Commons.Collections.LRUMap Synchronized(Commons.Collections.LRUMap table)
+member Commons.Collections.LRUMap :: method virtual System.Boolean Contains(System.Object key)
+member Commons.Collections.LRUMap :: method virtual System.Void Add(System.Object key,System.Object value)
+member Commons.Collections.LRUMap :: method virtual System.Void Clear()
+member Commons.Collections.LRUMap :: method virtual System.Void CopyTo(System.Array array,System.Int32 idx)
+member Commons.Collections.LRUMap :: method virtual System.Void Remove(System.Object key)
+member Commons.Collections.LRUMap :: property System.Boolean IsFixedSize {get;}
+member Commons.Collections.LRUMap :: property System.Boolean IsReadOnly {get;}
+member Commons.Collections.LRUMap :: property System.Boolean IsSynchronized {get;}
+member Commons.Collections.LRUMap :: property System.Collections.ICollection Keys {get;}
+member Commons.Collections.LRUMap :: property System.Collections.ICollection Values {get;}
+member Commons.Collections.LRUMap :: property System.Int32 Count {get;}
+member Commons.Collections.LRUMap :: property System.Int32 MaxSize {get;}
+member Commons.Collections.LRUMap :: property System.Object SyncRoot {get;}
+member Commons.Collections.LRUMap :: property System.Object this(System.Object key) {get;set;}
+member Commons.Collections.StringTokenizer :: ctor (System.String source)
+member Commons.Collections.StringTokenizer :: ctor (System.String source,System.String delimiters)
+member Commons.Collections.StringTokenizer :: method System.String NextToken(System.String delimiters)
+member Commons.Collections.StringTokenizer :: method virtual System.Boolean HasMoreTokens()
+member Commons.Collections.StringTokenizer :: method virtual System.String NextToken()
+member Commons.Collections.StringTokenizer :: property System.Int32 Count {get;}
+member NVelocity.App.Events.EventCartridge :: ctor ()
+member NVelocity.App.Events.EventCartridge :: event NVelocity.App.Events.NullSetEventHandler NullSet
+member NVelocity.App.Events.EventCartridge :: event System.EventHandler<NVelocity.App.Events.MethodExceptionEventArgs> MethodExceptionEvent
+member NVelocity.App.Events.EventCartridge :: event System.EventHandler<NVelocity.App.Events.ReferenceInsertionEventArgs> ReferenceInsertion
+member NVelocity.App.Events.EventCartridge :: method System.Boolean AttachToContext(NVelocity.Context.IContext context)
+member NVelocity.App.Events.MethodExceptionEventArgs :: ctor (System.Type targetClass,System.String targetMethod,System.Exception exceptionThrown)
+member NVelocity.App.Events.MethodExceptionEventArgs :: property System.Exception ExceptionThrown {get;}
+member NVelocity.App.Events.MethodExceptionEventArgs :: property System.Object ValueToRender {get;set;}
+member NVelocity.App.Events.MethodExceptionEventArgs :: property System.String TargetMethod {get;}
+member NVelocity.App.Events.MethodExceptionEventArgs :: property System.Type TargetClass {get;}
+member NVelocity.App.Events.NullSetEventArgs :: ctor (System.String lhs,System.String rhs)
+member NVelocity.App.Events.NullSetEventArgs :: property System.Boolean ShouldLog {get;set;}
+member NVelocity.App.Events.NullSetEventArgs :: property System.String LHS {get;}
+member NVelocity.App.Events.NullSetEventArgs :: property System.String RHS {get;}
+member NVelocity.App.Events.NullSetEventHandler :: ctor (System.Object object,System.IntPtr method)
+member NVelocity.App.Events.NullSetEventHandler :: method virtual System.IAsyncResult BeginInvoke(System.Object sender,NVelocity.App.Events.NullSetEventArgs e,System.AsyncCallback callback,System.Object object)
+member NVelocity.App.Events.NullSetEventHandler :: method virtual System.Void EndInvoke(System.IAsyncResult result)
+member NVelocity.App.Events.NullSetEventHandler :: method virtual System.Void Invoke(System.Object sender,NVelocity.App.Events.NullSetEventArgs e)
+member NVelocity.App.Events.ReferenceInsertionEventArgs :: ctor (System.Collections.Stack referenceStack,System.String rootString,System.Object value)
+member NVelocity.App.Events.ReferenceInsertionEventArgs :: method System.Collections.Stack GetCopyOfReferenceStack()
+member NVelocity.App.Events.ReferenceInsertionEventArgs :: property System.Object NewValue {get;set;}
+member NVelocity.App.Events.ReferenceInsertionEventArgs :: property System.Object OriginalValue {get;}
+member NVelocity.App.Events.ReferenceInsertionEventArgs :: property System.String RootString {get;}
+member NVelocity.App.FieldMethodizer :: ctor ()
+member NVelocity.App.FieldMethodizer :: ctor (System.Object o)
+member NVelocity.App.FieldMethodizer :: ctor (System.String s)
+member NVelocity.App.FieldMethodizer :: method System.Object Get(System.String fieldName)
+member NVelocity.App.FieldMethodizer :: method System.Void AddObject(System.Object o)
+member NVelocity.App.FieldMethodizer :: method System.Void AddObject(System.String s)
+member NVelocity.App.Tools.VelocityFormatter :: ctor (NVelocity.Context.IContext context)
+member NVelocity.App.Tools.VelocityFormatter :: method System.Object IsNull(System.Object o,System.Object defaultValue)
+member NVelocity.App.Tools.VelocityFormatter :: method System.String FormatArray(System.Object array)
+member NVelocity.App.Tools.VelocityFormatter :: method System.String FormatArray(System.Object array,System.String delim)
+member NVelocity.App.Tools.VelocityFormatter :: method System.String FormatArray(System.Object array,System.String delim,System.String finalDelimiter)
+member NVelocity.App.Tools.VelocityFormatter :: method System.String FormatLongDate(System.DateTime date)
+member NVelocity.App.Tools.VelocityFormatter :: method System.String FormatLongDateTime(System.DateTime date)
+member NVelocity.App.Tools.VelocityFormatter :: method System.String FormatShortDate(System.DateTime date)
+member NVelocity.App.Tools.VelocityFormatter :: method System.String FormatShortDateTime(System.DateTime date)
+member NVelocity.App.Tools.VelocityFormatter :: method System.String FormatVector(System.Collections.IList list)
+member NVelocity.App.Tools.VelocityFormatter :: method System.String FormatVector(System.Collections.IList list,System.String delim)
+member NVelocity.App.Tools.VelocityFormatter :: method System.String FormatVector(System.Collections.IList list,System.String delim,System.String finalDelimiter)
+member NVelocity.App.Tools.VelocityFormatter :: method System.String LimitLen(System.Int32 maximumLength,System.String value)
+member NVelocity.App.Tools.VelocityFormatter :: method System.String LimitLen(System.Int32 maximumLength,System.String value,System.String suffix)
+member NVelocity.App.Tools.VelocityFormatter :: method System.String MakeAlternator(System.String name,System.String alt1,System.String alt2)
+member NVelocity.App.Tools.VelocityFormatter :: method System.String MakeAlternator(System.String name,System.String alt1,System.String alt2,System.String alt3)
+member NVelocity.App.Tools.VelocityFormatter :: method System.String MakeAlternator(System.String name,System.String alt1,System.String alt2,System.String alt3,System.String alt4)
+member NVelocity.App.Tools.VelocityFormatter :: method System.String MakeAutoAlternator(System.String name,System.String alt1,System.String alt2)
+member NVelocity.App.Tools.VelocityFormatter+VelocityAlternator :: ctor (System.String[] alternates)
+member NVelocity.App.Tools.VelocityFormatter+VelocityAlternator :: method System.String Alternate()
+member NVelocity.App.Tools.VelocityFormatter+VelocityAlternator :: method virtual System.String ToString()
+member NVelocity.App.Tools.VelocityFormatter+VelocityAutoAlternator :: ctor (System.String[] alternates)
+member NVelocity.App.Tools.VelocityFormatter+VelocityAutoAlternator :: method virtual System.String ToString()
+member NVelocity.App.Velocity :: ctor ()
+member NVelocity.App.Velocity :: method static NVelocity.Template GetTemplate(System.String name)
+member NVelocity.App.Velocity :: method static NVelocity.Template GetTemplate(System.String name,System.String encoding)
+member NVelocity.App.Velocity :: method static System.Boolean Evaluate(NVelocity.Context.IContext context,System.IO.TextWriter writer,System.String logTag,System.IO.Stream instream)
+member NVelocity.App.Velocity :: method static System.Boolean Evaluate(NVelocity.Context.IContext context,System.IO.TextWriter writer,System.String logTag,System.IO.TextReader reader)
+member NVelocity.App.Velocity :: method static System.Boolean Evaluate(NVelocity.Context.IContext context,System.IO.TextWriter writer,System.String logTag,System.String inString)
+member NVelocity.App.Velocity :: method static System.Boolean InvokeVelocimacro(System.String vmName,System.String logTag,System.String[] parameters,NVelocity.Context.IContext context,System.IO.TextWriter writer)
+member NVelocity.App.Velocity :: method static System.Boolean MergeTemplate(System.String templateName,NVelocity.Context.IContext context,System.IO.TextWriter writer)
+member NVelocity.App.Velocity :: method static System.Boolean MergeTemplate(System.String templateName,System.String encoding,NVelocity.Context.IContext context,System.IO.TextWriter writer)
+member NVelocity.App.Velocity :: method static System.Boolean ResourceExists(System.String templateName)
+member NVelocity.App.Velocity :: method static System.Boolean TemplateExists(System.String resourceName)
+member NVelocity.App.Velocity :: method static System.Object GetProperty(System.String key)
+member NVelocity.App.Velocity :: method static System.Void AddProperty(System.String key,System.Object value)
+member NVelocity.App.Velocity :: method static System.Void ClearProperty(System.String key)
+member NVelocity.App.Velocity :: method static System.Void Debug(System.Object message)
+member NVelocity.App.Velocity :: method static System.Void Error(System.Object message)
+member NVelocity.App.Velocity :: method static System.Void Info(System.Object message)
+member NVelocity.App.Velocity :: method static System.Void Init()
+member NVelocity.App.Velocity :: method static System.Void Init(Commons.Collections.ExtendedProperties p)
+member NVelocity.App.Velocity :: method static System.Void Init(System.String propsFilename)
+member NVelocity.App.Velocity :: method static System.Void SetApplicationAttribute(System.Object key,System.Object value)
+member NVelocity.App.Velocity :: method static System.Void SetExtendedProperties(Commons.Collections.ExtendedProperties value)
+member NVelocity.App.Velocity :: method static System.Void SetProperty(System.String key,System.Object value)
+member NVelocity.App.Velocity :: method static System.Void Warn(System.Object message)
+member NVelocity.App.VelocityEngine :: ctor ()
+member NVelocity.App.VelocityEngine :: ctor (Commons.Collections.ExtendedProperties p)
+member NVelocity.App.VelocityEngine :: ctor (System.String propsFilename)
+member NVelocity.App.VelocityEngine :: method NVelocity.Template GetTemplate(System.String name)
+member NVelocity.App.VelocityEngine :: method NVelocity.Template GetTemplate(System.String name,System.String encoding)
+member NVelocity.App.VelocityEngine :: method System.Boolean Evaluate(NVelocity.Context.IContext context,System.IO.TextWriter writer,System.String logTag,System.IO.Stream instream)
+member NVelocity.App.VelocityEngine :: method System.Boolean Evaluate(NVelocity.Context.IContext context,System.IO.TextWriter writer,System.String logTag,System.IO.TextReader reader)
+member NVelocity.App.VelocityEngine :: method System.Boolean Evaluate(NVelocity.Context.IContext context,System.IO.TextWriter writer,System.String logTag,System.String inString)
+member NVelocity.App.VelocityEngine :: method System.Boolean InvokeVelocimacro(System.String vmName,System.String logTag,System.String[] parameters,NVelocity.Context.IContext context,System.IO.TextWriter writer)
+member NVelocity.App.VelocityEngine :: method System.Boolean MergeTemplate(System.String templateName,NVelocity.Context.IContext context,System.IO.TextWriter writer)
+member NVelocity.App.VelocityEngine :: method System.Boolean MergeTemplate(System.String templateName,System.String encoding,NVelocity.Context.IContext context,System.IO.TextWriter writer)
+member NVelocity.App.VelocityEngine :: method System.Boolean TemplateExists(System.String templateName)
+member NVelocity.App.VelocityEngine :: method System.Object GetProperty(System.String key)
+member NVelocity.App.VelocityEngine :: method System.Void AddProperty(System.String key,System.Object value)
+member NVelocity.App.VelocityEngine :: method System.Void ClearProperty(System.String key)
+member NVelocity.App.VelocityEngine :: method System.Void Debug(System.Object message)
+member NVelocity.App.VelocityEngine :: method System.Void Error(System.Object message)
+member NVelocity.App.VelocityEngine :: method System.Void Info(System.Object message)
+member NVelocity.App.VelocityEngine :: method System.Void Init()
+member NVelocity.App.VelocityEngine :: method System.Void Init(Commons.Collections.ExtendedProperties p)
+member NVelocity.App.VelocityEngine :: method System.Void Init(System.String propsFilename)
+member NVelocity.App.VelocityEngine :: method System.Void SetApplicationAttribute(System.Object key,System.Object value)
+member NVelocity.App.VelocityEngine :: method System.Void SetExtendedProperties(Commons.Collections.ExtendedProperties value)
+member NVelocity.App.VelocityEngine :: method System.Void SetProperty(System.String key,System.Object value)
+member NVelocity.App.VelocityEngine :: method System.Void Warn(System.Object message)
+member NVelocity.Context.AbstractContext :: ctor ()
+member NVelocity.Context.AbstractContext :: ctor (NVelocity.Context.IContext inner)
+member NVelocity.Context.AbstractContext :: method System.Boolean ContainsKey(System.Object key)
+member NVelocity.Context.AbstractContext :: method System.Object Get(System.String key)
+member NVelocity.Context.AbstractContext :: method System.Object Put(System.String key,System.Object value)
+member NVelocity.Context.AbstractContext :: method System.Object Remove(System.Object key)
+member NVelocity.Context.AbstractContext :: method abstract System.Boolean InternalContainsKey(System.Object key)
+member NVelocity.Context.AbstractContext :: method abstract System.Object InternalGet(System.String key)
+member NVelocity.Context.AbstractContext :: method abstract System.Object InternalPut(System.String key,System.Object value)
+member NVelocity.Context.AbstractContext :: method abstract System.Object InternalRemove(System.Object key)
+member NVelocity.Context.AbstractContext :: method abstract System.Object[] InternalGetKeys()
+member NVelocity.Context.AbstractContext :: property NVelocity.Context.IContext ChainedContext {get;}
+member NVelocity.Context.AbstractContext :: property System.Int32 Count {get;}
+member NVelocity.Context.AbstractContext :: property System.Object[] Keys {get;}
+member NVelocity.Context.IContext :: method abstract System.Boolean ContainsKey(System.Object key)
+member NVelocity.Context.IContext :: method abstract System.Object Get(System.String key)
+member NVelocity.Context.IContext :: method abstract System.Object Put(System.String key,System.Object value)
+member NVelocity.Context.IContext :: method abstract System.Object Remove(System.Object key)
+member NVelocity.Context.IContext :: property System.Int32 Count {get;}
+member NVelocity.Context.IContext :: property System.Object[] Keys {get;}
+member NVelocity.Context.IInternalContextAdapter :: method abstract System.Object Remove(System.Object key)
+member NVelocity.Context.IInternalEventContext :: method abstract NVelocity.App.Events.EventCartridge AttachEventCartridge(NVelocity.App.Events.EventCartridge eventCartridge)
+member NVelocity.Context.IInternalEventContext :: property NVelocity.App.Events.EventCartridge EventCartridge {get;}
+member NVelocity.Context.IInternalHousekeepingContext :: method abstract NVelocity.Util.Introspection.IntrospectionCacheData ICacheGet(System.Object key)
+member NVelocity.Context.IInternalHousekeepingContext :: method abstract System.Void ICachePut(System.Object key,NVelocity.Util.Introspection.IntrospectionCacheData o)
+member NVelocity.Context.IInternalHousekeepingContext :: method abstract System.Void PopCurrentTemplateName()
+member NVelocity.Context.IInternalHousekeepingContext :: method abstract System.Void PushCurrentTemplateName(System.String s)
+member NVelocity.Context.IInternalHousekeepingContext :: property NVelocity.Runtime.Resource.Resource CurrentResource {get;set;}
+member NVelocity.Context.IInternalHousekeepingContext :: property System.Object[] TemplateNameStack {get;}
+member NVelocity.Context.IInternalHousekeepingContext :: property System.String CurrentTemplateName {get;}
+member NVelocity.Context.IInternalWrapperContext :: property NVelocity.Context.IContext InternalUserContext {get;}
+member NVelocity.Context.IInternalWrapperContext :: property NVelocity.Context.IInternalContextAdapter BaseContext {get;}
+member NVelocity.Context.InternalContextAdapterImpl :: ctor (NVelocity.Context.IContext c)
+member NVelocity.Context.InternalContextAdapterImpl :: method NVelocity.App.Events.EventCartridge AttachEventCartridge(NVelocity.App.Events.EventCartridge eventCartridge)
+member NVelocity.Context.InternalContextAdapterImpl :: method NVelocity.Util.Introspection.IntrospectionCacheData ICacheGet(System.Object key)
+member NVelocity.Context.InternalContextAdapterImpl :: method System.Boolean Contains(System.Object key)
+member NVelocity.Context.InternalContextAdapterImpl :: method System.Boolean ContainsKey(System.Object key)
+member NVelocity.Context.InternalContextAdapterImpl :: method System.Collections.IDictionaryEnumerator GetEnumerator()
+member NVelocity.Context.InternalContextAdapterImpl :: method System.Object Get(System.String key)
+member NVelocity.Context.InternalContextAdapterImpl :: method System.Object Put(System.String key,System.Object value)
+member NVelocity.Context.InternalContextAdapterImpl :: method System.Object Remove(System.Object key)
+member NVelocity.Context.InternalContextAdapterImpl :: method System.Void Add(System.Object key,System.Object value)
+member NVelocity.Context.InternalContextAdapterImpl :: method System.Void Clear()
+member NVelocity.Context.InternalContextAdapterImpl :: method System.Void CopyTo(System.Array array,System.Int32 index)
+member NVelocity.Context.InternalContextAdapterImpl :: method System.Void ICachePut(System.Object key,NVelocity.Util.Introspection.IntrospectionCacheData o)
+member NVelocity.Context.InternalContextAdapterImpl :: method System.Void PopCurrentTemplateName()
+member NVelocity.Context.InternalContextAdapterImpl :: method System.Void PushCurrentTemplateName(System.String s)
+member NVelocity.Context.InternalContextAdapterImpl :: property NVelocity.App.Events.EventCartridge EventCartridge {get;}
+member NVelocity.Context.InternalContextAdapterImpl :: property NVelocity.Context.IContext InternalUserContext {get;}
+member NVelocity.Context.InternalContextAdapterImpl :: property NVelocity.Context.IInternalContextAdapter BaseContext {get;}
+member NVelocity.Context.InternalContextAdapterImpl :: property NVelocity.Runtime.Resource.Resource CurrentResource {get;set;}
+member NVelocity.Context.InternalContextAdapterImpl :: property System.Boolean IsFixedSize {get;}
+member NVelocity.Context.InternalContextAdapterImpl :: property System.Boolean IsReadOnly {get;}
+member NVelocity.Context.InternalContextAdapterImpl :: property System.Boolean IsSynchronized {get;}
+member NVelocity.Context.InternalContextAdapterImpl :: property System.Collections.ICollection Values {get;}
+member NVelocity.Context.InternalContextAdapterImpl :: property System.Int32 Count {get;}
+member NVelocity.Context.InternalContextAdapterImpl :: property System.Object SyncRoot {get;}
+member NVelocity.Context.InternalContextAdapterImpl :: property System.Object this(System.Object key) {get;set;}
+member NVelocity.Context.InternalContextAdapterImpl :: property System.Object[] Keys {get;}
+member NVelocity.Context.InternalContextAdapterImpl :: property System.Object[] TemplateNameStack {get;}
+member NVelocity.Context.InternalContextAdapterImpl :: property System.String CurrentTemplateName {get;}
+member NVelocity.Context.InternalContextAdapterImplEnumerator :: ctor (NVelocity.Context.IContext context)
+member NVelocity.Context.InternalContextAdapterImplEnumerator :: method System.Boolean MoveNext()
+member NVelocity.Context.InternalContextAdapterImplEnumerator :: method System.Void Reset()
+member NVelocity.Context.InternalContextAdapterImplEnumerator :: property System.Collections.DictionaryEntry Entry {get;}
+member NVelocity.Context.InternalContextAdapterImplEnumerator :: property System.Object Current {get;}
+member NVelocity.Context.InternalContextAdapterImplEnumerator :: property System.Object Key {get;}
+member NVelocity.Context.InternalContextAdapterImplEnumerator :: property System.Object Value {get;}
+member NVelocity.Context.InternalContextBase :: ctor ()
+member NVelocity.Context.InternalContextBase :: method NVelocity.App.Events.EventCartridge AttachEventCartridge(NVelocity.App.Events.EventCartridge eventCartridge)
+member NVelocity.Context.InternalContextBase :: method NVelocity.Util.Introspection.IntrospectionCacheData ICacheGet(System.Object key)
+member NVelocity.Context.InternalContextBase :: method System.Void ICachePut(System.Object key,NVelocity.Util.Introspection.IntrospectionCacheData o)
+member NVelocity.Context.InternalContextBase :: method System.Void PopCurrentTemplateName()
+member NVelocity.Context.InternalContextBase :: method System.Void PushCurrentTemplateName(System.String s)
+member NVelocity.Context.InternalContextBase :: property NVelocity.App.Events.EventCartridge EventCartridge {get;}
+member NVelocity.Context.InternalContextBase :: property NVelocity.Runtime.Resource.Resource CurrentResource {get;set;}
+member NVelocity.Context.InternalContextBase :: property System.Object[] TemplateNameStack {get;}
+member NVelocity.Context.InternalContextBase :: property System.String CurrentTemplateName {get;}
+member NVelocity.Context.VMContext :: ctor (NVelocity.Context.IInternalContextAdapter inner,NVelocity.Runtime.IRuntimeServices runtimeServices)
+member NVelocity.Context.VMContext :: method NVelocity.App.Events.EventCartridge AttachEventCartridge(NVelocity.App.Events.EventCartridge eventCartridge)
+member NVelocity.Context.VMContext :: method NVelocity.Util.Introspection.IntrospectionCacheData ICacheGet(System.Object key)
+member NVelocity.Context.VMContext :: method System.Boolean Contains(System.Object key)
+member NVelocity.Context.VMContext :: method System.Boolean ContainsKey(System.Object key)
+member NVelocity.Context.VMContext :: method System.Collections.IDictionaryEnumerator GetEnumerator()
+member NVelocity.Context.VMContext :: method System.Object Get(System.String key)
+member NVelocity.Context.VMContext :: method System.Object Put(System.String key,System.Object value)
+member NVelocity.Context.VMContext :: method System.Object Remove(System.Object key)
+member NVelocity.Context.VMContext :: method System.Void Add(System.Object key,System.Object value)
+member NVelocity.Context.VMContext :: method System.Void AddVMProxyArg(NVelocity.Runtime.Directive.VMProxyArg vmpa)
+member NVelocity.Context.VMContext :: method System.Void Clear()
+member NVelocity.Context.VMContext :: method System.Void CopyTo(System.Array array,System.Int32 index)
+member NVelocity.Context.VMContext :: method System.Void ICachePut(System.Object key,NVelocity.Util.Introspection.IntrospectionCacheData o)
+member NVelocity.Context.VMContext :: method System.Void PopCurrentTemplateName()
+member NVelocity.Context.VMContext :: method System.Void PushCurrentTemplateName(System.String s)
+member NVelocity.Context.VMContext :: property NVelocity.App.Events.EventCartridge EventCartridge {get;}
+member NVelocity.Context.VMContext :: property NVelocity.Context.IContext InternalUserContext {get;}
+member NVelocity.Context.VMContext :: property NVelocity.Context.IInternalContextAdapter BaseContext {get;}
+member NVelocity.Context.VMContext :: property NVelocity.Runtime.Resource.Resource CurrentResource {get;set;}
+member NVelocity.Context.VMContext :: property System.Boolean IsFixedSize {get;}
+member NVelocity.Context.VMContext :: property System.Boolean IsReadOnly {get;}
+member NVelocity.Context.VMContext :: property System.Boolean IsSynchronized {get;}
+member NVelocity.Context.VMContext :: property System.Collections.ICollection Values {get;}
+member NVelocity.Context.VMContext :: property System.Int32 Count {get;}
+member NVelocity.Context.VMContext :: property System.Object SyncRoot {get;}
+member NVelocity.Context.VMContext :: property System.Object this(System.Object key) {get;set;}
+member NVelocity.Context.VMContext :: property System.Object[] Keys {get;}
+member NVelocity.Context.VMContext :: property System.Object[] TemplateNameStack {get;}
+member NVelocity.Context.VMContext :: property System.String CurrentTemplateName {get;}
+member NVelocity.Exception.MethodInvocationException :: ctor (System.String message,System.Exception innerException,System.String methodName)
+member NVelocity.Exception.MethodInvocationException :: method virtual System.Void GetObjectData(System.Runtime.Serialization.SerializationInfo info,System.Runtime.Serialization.StreamingContext context)
+member NVelocity.Exception.MethodInvocationException :: property System.String MethodName {get;}
+member NVelocity.Exception.MethodInvocationException :: property System.String ReferenceName {get;set;}
+member NVelocity.Exception.ParseErrorException :: ctor (System.String exceptionMessage)
+member NVelocity.Exception.ParseErrorException :: ctor (System.String exceptionMessage,System.Exception innerException)
+member NVelocity.Exception.ResourceNotFoundException :: ctor (System.Runtime.Serialization.SerializationInfo info,System.Runtime.Serialization.StreamingContext context)
+member NVelocity.Exception.ResourceNotFoundException :: ctor (System.String exceptionMessage)
+member NVelocity.Exception.ResourceNotFoundException :: ctor (System.String message,System.Exception innerException)
+member NVelocity.Exception.VelocityException :: ctor (System.String exceptionMessage)
+member NVelocity.Exception.VelocityException :: ctor (System.String message,System.Exception innerException)
+member NVelocity.IDuck :: method abstract System.Object GetInvoke(System.String propName)
+member NVelocity.IDuck :: method abstract System.Object Invoke(System.String method,System.Object[] args)
+member NVelocity.IDuck :: method abstract System.Void SetInvoke(System.String propName,System.Object value)
+member NVelocity.Runtime.Directive.AbstractForeachSection :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Directive.AbstractForeachSection :: property NVelocity.Runtime.Directive.DirectiveType Type {get;}
+member NVelocity.Runtime.Directive.AbstractForeachSection :: property NVelocity.Runtime.Directive.ForeachSectionEnum Section {get;}
+member NVelocity.Runtime.Directive.AbstractForeachSection :: property System.Boolean AcceptParams {get;}
+member NVelocity.Runtime.Directive.AbstractForeachSection :: property System.String Name {get;set;}
+member NVelocity.Runtime.Directive.BlockComponent :: ctor ()
+member NVelocity.Runtime.Directive.BlockComponent :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Directive.BlockComponent :: property NVelocity.Runtime.Directive.DirectiveType Type {get;}
+member NVelocity.Runtime.Directive.BlockComponent :: property System.String Name {get;set;}
+member NVelocity.Runtime.Directive.Break :: ctor ()
+member NVelocity.Runtime.Directive.Break :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Directive.Break :: property NVelocity.Runtime.Directive.DirectiveType Type {get;}
+member NVelocity.Runtime.Directive.Break :: property System.Boolean AcceptParams {get;}
+member NVelocity.Runtime.Directive.Break :: property System.String Name {get;set;}
+member NVelocity.Runtime.Directive.BreakException :: ctor ()
+member NVelocity.Runtime.Directive.Component :: ctor ()
+member NVelocity.Runtime.Directive.Component :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Directive.Component :: property NVelocity.Runtime.Directive.DirectiveType Type {get;}
+member NVelocity.Runtime.Directive.Component :: property System.String Name {get;set;}
+member NVelocity.Runtime.Directive.Directive :: method System.Void SetLocation(System.Int32 line,System.Int32 column)
+member NVelocity.Runtime.Directive.Directive :: method abstract System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Directive.Directive :: method virtual NVelocity.Runtime.Directive.Directive CreateNestedDirective(System.String name)
+member NVelocity.Runtime.Directive.Directive :: method virtual System.Boolean SupportsNestedDirective(System.String name)
+member NVelocity.Runtime.Directive.Directive :: method virtual System.Void Init(NVelocity.Runtime.IRuntimeServices rs,NVelocity.Context.IInternalContextAdapter context,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Directive.Directive :: property NVelocity.Runtime.Directive.DirectiveType Type {get;}
+member NVelocity.Runtime.Directive.Directive :: property System.Boolean AcceptParams {get;}
+member NVelocity.Runtime.Directive.Directive :: property System.Int32 Column {get;}
+member NVelocity.Runtime.Directive.Directive :: property System.Int32 Line {get;}
+member NVelocity.Runtime.Directive.Directive :: property System.String Name {get;set;}
+member NVelocity.Runtime.Directive.DirectiveManager :: ctor ()
+member NVelocity.Runtime.Directive.DirectiveManager :: method virtual NVelocity.Runtime.Directive.Directive Create(System.String name,System.Collections.Stack directiveStack)
+member NVelocity.Runtime.Directive.DirectiveManager :: method virtual System.Boolean Contains(System.String name)
+member NVelocity.Runtime.Directive.DirectiveManager :: method virtual System.Void Register(System.String directiveTypeName)
+member NVelocity.Runtime.Directive.DirectiveType :: field System.Int32 value__
+member NVelocity.Runtime.Directive.DirectiveType :: field const NVelocity.Runtime.Directive.DirectiveType BLOCK = 1
+member NVelocity.Runtime.Directive.DirectiveType :: field const NVelocity.Runtime.Directive.DirectiveType LINE = 2
+member NVelocity.Runtime.Directive.Foreach :: ctor ()
+member NVelocity.Runtime.Directive.Foreach :: method virtual NVelocity.Runtime.Directive.Directive CreateNestedDirective(System.String name)
+member NVelocity.Runtime.Directive.Foreach :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Directive.Foreach :: method virtual System.Boolean SupportsNestedDirective(System.String name)
+member NVelocity.Runtime.Directive.Foreach :: method virtual System.Void Init(NVelocity.Runtime.IRuntimeServices rs,NVelocity.Context.IInternalContextAdapter context,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Directive.Foreach :: property NVelocity.Runtime.Directive.DirectiveType Type {get;}
+member NVelocity.Runtime.Directive.Foreach :: property System.String Name {get;set;}
+member NVelocity.Runtime.Directive.ForeachAfterAllSection :: ctor ()
+member NVelocity.Runtime.Directive.ForeachAfterAllSection :: property NVelocity.Runtime.Directive.ForeachSectionEnum Section {get;}
+member NVelocity.Runtime.Directive.ForeachAfterSection :: ctor ()
+member NVelocity.Runtime.Directive.ForeachAfterSection :: property NVelocity.Runtime.Directive.ForeachSectionEnum Section {get;}
+member NVelocity.Runtime.Directive.ForeachBeforeAllSection :: ctor ()
+member NVelocity.Runtime.Directive.ForeachBeforeAllSection :: property NVelocity.Runtime.Directive.ForeachSectionEnum Section {get;}
+member NVelocity.Runtime.Directive.ForeachBeforeSection :: ctor ()
+member NVelocity.Runtime.Directive.ForeachBeforeSection :: property NVelocity.Runtime.Directive.ForeachSectionEnum Section {get;}
+member NVelocity.Runtime.Directive.ForeachBetweenSection :: ctor ()
+member NVelocity.Runtime.Directive.ForeachBetweenSection :: property NVelocity.Runtime.Directive.ForeachSectionEnum Section {get;}
+member NVelocity.Runtime.Directive.ForeachEachSection :: ctor ()
+member NVelocity.Runtime.Directive.ForeachEachSection :: property NVelocity.Runtime.Directive.ForeachSectionEnum Section {get;}
+member NVelocity.Runtime.Directive.ForeachEvenSection :: ctor ()
+member NVelocity.Runtime.Directive.ForeachEvenSection :: property NVelocity.Runtime.Directive.ForeachSectionEnum Section {get;}
+member NVelocity.Runtime.Directive.ForeachNoDataSection :: ctor ()
+member NVelocity.Runtime.Directive.ForeachNoDataSection :: property NVelocity.Runtime.Directive.ForeachSectionEnum Section {get;}
+member NVelocity.Runtime.Directive.ForeachOddSection :: ctor ()
+member NVelocity.Runtime.Directive.ForeachOddSection :: property NVelocity.Runtime.Directive.ForeachSectionEnum Section {get;}
+member NVelocity.Runtime.Directive.ForeachSectionEnum :: field System.Int32 value__
+member NVelocity.Runtime.Directive.ForeachSectionEnum :: field const NVelocity.Runtime.Directive.ForeachSectionEnum After = 8
+member NVelocity.Runtime.Directive.ForeachSectionEnum :: field const NVelocity.Runtime.Directive.ForeachSectionEnum AfterAll = 6
+member NVelocity.Runtime.Directive.ForeachSectionEnum :: field const NVelocity.Runtime.Directive.ForeachSectionEnum Before = 7
+member NVelocity.Runtime.Directive.ForeachSectionEnum :: field const NVelocity.Runtime.Directive.ForeachSectionEnum BeforeAll = 5
+member NVelocity.Runtime.Directive.ForeachSectionEnum :: field const NVelocity.Runtime.Directive.ForeachSectionEnum Between = 1
+member NVelocity.Runtime.Directive.ForeachSectionEnum :: field const NVelocity.Runtime.Directive.ForeachSectionEnum Each = 0
+member NVelocity.Runtime.Directive.ForeachSectionEnum :: field const NVelocity.Runtime.Directive.ForeachSectionEnum Even = 3
+member NVelocity.Runtime.Directive.ForeachSectionEnum :: field const NVelocity.Runtime.Directive.ForeachSectionEnum NoData = 4
+member NVelocity.Runtime.Directive.ForeachSectionEnum :: field const NVelocity.Runtime.Directive.ForeachSectionEnum Odd = 2
+member NVelocity.Runtime.Directive.IDirectiveManager :: method abstract NVelocity.Runtime.Directive.Directive Create(System.String name,System.Collections.Stack directiveStack)
+member NVelocity.Runtime.Directive.IDirectiveManager :: method abstract System.Boolean Contains(System.String name)
+member NVelocity.Runtime.Directive.IDirectiveManager :: method abstract System.Void Register(System.String directiveTypeName)
+member NVelocity.Runtime.Directive.IForeachSection :: property NVelocity.Runtime.Directive.ForeachSectionEnum Section {get;}
+member NVelocity.Runtime.Directive.Include :: ctor ()
+member NVelocity.Runtime.Directive.Include :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Directive.Include :: method virtual System.Void Init(NVelocity.Runtime.IRuntimeServices rs,NVelocity.Context.IInternalContextAdapter context,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Directive.Include :: property NVelocity.Runtime.Directive.DirectiveType Type {get;}
+member NVelocity.Runtime.Directive.Include :: property System.String Name {get;set;}
+member NVelocity.Runtime.Directive.Literal :: ctor ()
+member NVelocity.Runtime.Directive.Literal :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Directive.Literal :: method virtual System.Void Init(NVelocity.Runtime.IRuntimeServices rs,NVelocity.Context.IInternalContextAdapter context,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Directive.Literal :: property NVelocity.Runtime.Directive.DirectiveType Type {get;}
+member NVelocity.Runtime.Directive.Literal :: property System.String Name {get;set;}
+member NVelocity.Runtime.Directive.Macro :: ctor ()
+member NVelocity.Runtime.Directive.Macro :: method static System.Void processAndRegister(NVelocity.Runtime.IRuntimeServices rs,NVelocity.Runtime.Parser.Node.INode node,System.String sourceTemplate)
+member NVelocity.Runtime.Directive.Macro :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Directive.Macro :: property NVelocity.Runtime.Directive.DirectiveType Type {get;}
+member NVelocity.Runtime.Directive.Macro :: property System.String Name {get;set;}
+member NVelocity.Runtime.Directive.Parse :: ctor ()
+member NVelocity.Runtime.Directive.Parse :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Directive.Parse :: property NVelocity.Runtime.Directive.DirectiveType Type {get;}
+member NVelocity.Runtime.Directive.Parse :: property System.String Name {get;set;}
+member NVelocity.Runtime.Directive.ParseDirectiveException :: method System.Void addFile(System.String s)
+member NVelocity.Runtime.Directive.ParseDirectiveException :: property System.String Message {get;}
+member NVelocity.Runtime.Directive.VMProxyArg :: ctor (NVelocity.Runtime.Directive.VMProxyArg model,NVelocity.Context.IInternalContextAdapter c)
+member NVelocity.Runtime.Directive.VMProxyArg :: ctor (NVelocity.Runtime.IRuntimeServices rs,System.String contextRef,System.String callerRef,System.Int32 t)
+member NVelocity.Runtime.Directive.VMProxyArg :: method System.Boolean isConstant()
+member NVelocity.Runtime.Directive.VMProxyArg :: method System.Object getObject(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Directive.VMProxyArg :: method System.Object setObject(NVelocity.Context.IInternalContextAdapter context,System.Object o)
+member NVelocity.Runtime.Directive.VMProxyArg :: property NVelocity.Runtime.Parser.Node.SimpleNode NodeTree {get;}
+member NVelocity.Runtime.Directive.VMProxyArg :: property System.Int32 Type {get;}
+member NVelocity.Runtime.Directive.VMProxyArg :: property System.Object StaticObject {get;}
+member NVelocity.Runtime.Directive.VMProxyArg :: property System.String CallerReference {get;}
+member NVelocity.Runtime.Directive.VMProxyArg :: property System.String ContextReference {get;}
+member NVelocity.Runtime.Directive.VelocimacroProxy :: ctor ()
+member NVelocity.Runtime.Directive.VelocimacroProxy :: method System.Boolean setupMacro(System.String[] callArgs,System.Int32[] callArgTypes)
+member NVelocity.Runtime.Directive.VelocimacroProxy :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Directive.VelocimacroProxy :: method virtual System.Void Init(NVelocity.Runtime.IRuntimeServices rs,NVelocity.Context.IInternalContextAdapter context,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Directive.VelocimacroProxy :: property NVelocity.Runtime.Directive.DirectiveType Type {get;}
+member NVelocity.Runtime.Directive.VelocimacroProxy :: property NVelocity.Runtime.Parser.Node.SimpleNode NodeTree {set;}
+member NVelocity.Runtime.Directive.VelocimacroProxy :: property System.Int32 NumArgs {get;}
+member NVelocity.Runtime.Directive.VelocimacroProxy :: property System.String MacroBody {set;}
+member NVelocity.Runtime.Directive.VelocimacroProxy :: property System.String Name {get;set;}
+member NVelocity.Runtime.Directive.VelocimacroProxy :: property System.String Namespace {set;}
+member NVelocity.Runtime.Directive.VelocimacroProxy :: property System.String[] ArgArray {set;}
+member NVelocity.Runtime.Exception.NodeException :: ctor (System.Runtime.Serialization.SerializationInfo info,System.Runtime.Serialization.StreamingContext context)
+member NVelocity.Runtime.Exception.NodeException :: ctor (System.String exceptionMessage,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.Exception.ReferenceException :: ctor (System.Runtime.Serialization.SerializationInfo info,System.Runtime.Serialization.StreamingContext context)
+member NVelocity.Runtime.Exception.ReferenceException :: ctor (System.String exceptionMessage,NVelocity.Runtime.Parser.Node.INode node)
+member NVelocity.Runtime.IRuntimeLogger :: method abstract System.Void Debug(System.Object message)
+member NVelocity.Runtime.IRuntimeLogger :: method abstract System.Void Error(System.Object message)
+member NVelocity.Runtime.IRuntimeLogger :: method abstract System.Void Info(System.Object message)
+member NVelocity.Runtime.IRuntimeLogger :: method abstract System.Void Warn(System.Object message)
+member NVelocity.Runtime.IRuntimeServices :: method abstract NVelocity.Runtime.Directive.Directive GetVelocimacro(System.String vmName,System.String templateName)
+member NVelocity.Runtime.IRuntimeServices :: method abstract NVelocity.Runtime.Parser.Node.SimpleNode Parse(System.IO.TextReader reader,System.String templateName)
+member NVelocity.Runtime.IRuntimeServices :: method abstract NVelocity.Runtime.Parser.Node.SimpleNode Parse(System.IO.TextReader reader,System.String templateName,System.Boolean dumpNamespace)
+member NVelocity.Runtime.IRuntimeServices :: method abstract NVelocity.Runtime.Resource.ContentResource GetContent(System.String name)
+member NVelocity.Runtime.IRuntimeServices :: method abstract NVelocity.Runtime.Resource.ContentResource GetContent(System.String name,System.String encoding)
+member NVelocity.Runtime.IRuntimeServices :: method abstract NVelocity.Template GetTemplate(System.String name)
+member NVelocity.Runtime.IRuntimeServices :: method abstract NVelocity.Template GetTemplate(System.String name,System.String encoding)
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.Boolean AddVelocimacro(System.String name,System.String macro,System.String[] argArray,System.String sourceTemplate)
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.Boolean DumpVMNamespace(System.String ns)
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.Boolean GetBoolean(System.String key,System.Boolean def)
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.Boolean IsVelocimacro(System.String vmName,System.String templateName)
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.Int32 GetInt(System.String key)
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.Int32 GetInt(System.String key,System.Int32 defaultValue)
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.Object GetApplicationAttribute(System.Object key)
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.Object GetProperty(System.String key)
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.Object SetApplicationAttribute(System.Object key,System.Object value)
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.String GetLoaderNameForResource(System.String resourceName)
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.String GetString(System.String key)
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.String GetString(System.String key,System.String defaultValue)
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.Void AddProperty(System.String key,System.Object value)
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.Void ClearProperty(System.String key)
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.Void Init()
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.Void Init(System.String configurationFile)
+member NVelocity.Runtime.IRuntimeServices :: method abstract System.Void SetProperty(System.String key,System.Object value)
+member NVelocity.Runtime.IRuntimeServices :: property Commons.Collections.ExtendedProperties Configuration {get;set;}
+member NVelocity.Runtime.IRuntimeServices :: property NVelocity.Util.Introspection.IUberspect Uberspect {get;}
+member NVelocity.Runtime.IRuntimeServices :: property NVelocity.Util.Introspection.Introspector Introspector {get;}
+member NVelocity.Runtime.Log.ILogSystem :: method abstract System.Void Init(NVelocity.Runtime.IRuntimeServices rs)
+member NVelocity.Runtime.Log.ILogSystem :: method abstract System.Void LogVelocityMessage(NVelocity.Runtime.Log.LogLevel level,System.String message)
+member NVelocity.Runtime.Log.LogLevel :: field System.Int32 value__
+member NVelocity.Runtime.Log.LogLevel :: field const NVelocity.Runtime.Log.LogLevel Debug = 0
+member NVelocity.Runtime.Log.LogLevel :: field const NVelocity.Runtime.Log.LogLevel Error = 3
+member NVelocity.Runtime.Log.LogLevel :: field const NVelocity.Runtime.Log.LogLevel Info = 1
+member NVelocity.Runtime.Log.LogLevel :: field const NVelocity.Runtime.Log.LogLevel Warn = 2
+member NVelocity.Runtime.Log.LogManager :: ctor ()
+member NVelocity.Runtime.Log.LogManager :: method static NVelocity.Runtime.Log.ILogSystem CreateLogSystem(NVelocity.Runtime.IRuntimeServices runtimeServices)
+member NVelocity.Runtime.Log.NullLogSystem :: ctor ()
+member NVelocity.Runtime.Log.NullLogSystem :: method System.Void Init(NVelocity.Runtime.IRuntimeServices rs)
+member NVelocity.Runtime.Log.NullLogSystem :: method System.Void LogVelocityMessage(NVelocity.Runtime.Log.LogLevel level,System.String message)
+member NVelocity.Runtime.Parser.ICharStream :: method abstract System.Boolean BeginToken()
+member NVelocity.Runtime.Parser.ICharStream :: method abstract System.Boolean ReadChar()
+member NVelocity.Runtime.Parser.ICharStream :: method abstract System.Char[] GetSuffix(System.Int32 len)
+member NVelocity.Runtime.Parser.ICharStream :: method abstract System.String GetImage()
+member NVelocity.Runtime.Parser.ICharStream :: method abstract System.Void Backup(System.Int32 amount)
+member NVelocity.Runtime.Parser.ICharStream :: method abstract System.Void Done()
+member NVelocity.Runtime.Parser.ICharStream :: property System.Char CurrentCharacter {get;}
+member NVelocity.Runtime.Parser.ICharStream :: property System.Int32 BeginColumn {get;}
+member NVelocity.Runtime.Parser.ICharStream :: property System.Int32 BeginLine {get;}
+member NVelocity.Runtime.Parser.ICharStream :: property System.Int32 Column {get;}
+member NVelocity.Runtime.Parser.ICharStream :: property System.Int32 EndColumn {get;}
+member NVelocity.Runtime.Parser.ICharStream :: property System.Int32 EndLine {get;}
+member NVelocity.Runtime.Parser.ICharStream :: property System.Int32 Line {get;}
+member NVelocity.Runtime.Parser.Node.ASTAddNode :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTAddNode :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTAddNode :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTAddNode :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTAndNode :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTAndNode :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTAndNode :: method virtual System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTAndNode :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTAndNode :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTAssignment :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTAssignment :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTAssignment :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTBlock :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTBlock :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTBlock :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer)
+member NVelocity.Runtime.Parser.Node.ASTBlock :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTComment :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTComment :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTComment :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTDirective :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTDirective :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTDirective :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer)
+member NVelocity.Runtime.Parser.Node.ASTDirective :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTDirective :: method virtual System.Object Init(NVelocity.Context.IInternalContextAdapter context,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTDirective :: property NVelocity.Runtime.Directive.Directive Directive {get;set;}
+member NVelocity.Runtime.Parser.Node.ASTDirective :: property System.String DirectiveName {get;set;}
+member NVelocity.Runtime.Parser.Node.ASTDivNode :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTDivNode :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTDivNode :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTDivNode :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTEQNode :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTEQNode :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTEQNode :: method virtual System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTEQNode :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTElseIfStatement :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTElseIfStatement :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTElseIfStatement :: method virtual System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTElseIfStatement :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer)
+member NVelocity.Runtime.Parser.Node.ASTElseIfStatement :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTElseStatement :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTElseStatement :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTElseStatement :: method virtual System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTElseStatement :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTEscape :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTEscape :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTEscape :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer)
+member NVelocity.Runtime.Parser.Node.ASTEscape :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTEscape :: method virtual System.Object Init(NVelocity.Context.IInternalContextAdapter context,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTEscapedDirective :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTEscapedDirective :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTEscapedDirective :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer)
+member NVelocity.Runtime.Parser.Node.ASTEscapedDirective :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTExpression :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTExpression :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTExpression :: method virtual System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTExpression :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTExpression :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTFalse :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTFalse :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTFalse :: method virtual System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTFalse :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTFalse :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTGENode :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTGENode :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTGENode :: method virtual System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTGENode :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTGTNode :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTGTNode :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTGTNode :: method virtual System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTGTNode :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTIdentifier :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTIdentifier :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTIdentifier :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTIdentifier :: method virtual System.Object Execute(System.Object o,NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTIdentifier :: method virtual System.Object Init(NVelocity.Context.IInternalContextAdapter context,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTIfStatement :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTIfStatement :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTIfStatement :: method System.Void Process(NVelocity.Context.IInternalContextAdapter context,NVelocity.Runtime.Parser.Node.IParserVisitor visitor)
+member NVelocity.Runtime.Parser.Node.ASTIfStatement :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer)
+member NVelocity.Runtime.Parser.Node.ASTIfStatement :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTIncludeStatement :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTIncludeStatement :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTIncludeStatement :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTIntegerRange :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTIntegerRange :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTIntegerRange :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTIntegerRange :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTLENode :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTLENode :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTLENode :: method virtual System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTLENode :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTLTNode :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTLTNode :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTLTNode :: method virtual System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTLTNode :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTMap :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTMap :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTMap :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTMap :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTMethod :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTMethod :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTMethod :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTMethod :: method virtual System.Object Execute(System.Object o,NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTMethod :: method virtual System.Object Init(NVelocity.Context.IInternalContextAdapter context,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTModNode :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTModNode :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTModNode :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTModNode :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTMulNode :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTMulNode :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTMulNode :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTMulNode :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTNENode :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTNENode :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTNENode :: method virtual System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTNENode :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTNotNode :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTNotNode :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTNotNode :: method virtual System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTNotNode :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTNotNode :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTNumberLiteral :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTNumberLiteral :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTNumberLiteral :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTNumberLiteral :: method virtual System.Object Init(NVelocity.Context.IInternalContextAdapter context,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTNumberLiteral :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTObjectArray :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTObjectArray :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTObjectArray :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTObjectArray :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTOrNode :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTOrNode :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTOrNode :: method virtual System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTOrNode :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTOrNode :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTParameters :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTParameters :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTParameters :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTReference :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTReference :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTReference :: method System.Boolean SetValue(NVelocity.Context.IInternalContextAdapter context,System.Object value)
+member NVelocity.Runtime.Parser.Node.ASTReference :: method System.Object GetVariableValue(NVelocity.Context.IContext context,System.String variable)
+member NVelocity.Runtime.Parser.Node.ASTReference :: method System.Void SetLiteral(System.String value)
+member NVelocity.Runtime.Parser.Node.ASTReference :: method virtual System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTReference :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer)
+member NVelocity.Runtime.Parser.Node.ASTReference :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTReference :: method virtual System.Object Execute(System.Object o,NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTReference :: method virtual System.Object Init(NVelocity.Context.IInternalContextAdapter context,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTReference :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTReference :: property System.String Literal {get;}
+member NVelocity.Runtime.Parser.Node.ASTReference :: property System.String RootString {get;}
+member NVelocity.Runtime.Parser.Node.ASTSetDirective :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTSetDirective :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTSetDirective :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer)
+member NVelocity.Runtime.Parser.Node.ASTSetDirective :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTSetDirective :: method virtual System.Object Init(NVelocity.Context.IInternalContextAdapter context,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTStringLiteral :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTStringLiteral :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTStringLiteral :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTStringLiteral :: method virtual System.Object Init(NVelocity.Context.IInternalContextAdapter context,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTStringLiteral :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTSubtractNode :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTSubtractNode :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTSubtractNode :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTSubtractNode :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTText :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTText :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTText :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer)
+member NVelocity.Runtime.Parser.Node.ASTText :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTText :: method virtual System.Object Init(NVelocity.Context.IInternalContextAdapter context,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTText :: property System.String Text {get;}
+member NVelocity.Runtime.Parser.Node.ASTTrue :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTTrue :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTTrue :: method virtual System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTTrue :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTTrue :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.ASTVariable :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTVariable :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTVariable :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTWord :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTWord :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTWord :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.ASTprocess :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTprocess :: ctor (System.Int32 id)
+member NVelocity.Runtime.Parser.Node.ASTprocess :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.AbstractExecutor :: method abstract System.Object Execute(System.Object o)
+member NVelocity.Runtime.Parser.Node.AbstractExecutor :: property System.Boolean IsAlive {get;}
+member NVelocity.Runtime.Parser.Node.AbstractExecutor :: property System.Object Value {get;}
+member NVelocity.Runtime.Parser.Node.AbstractExecutor :: property System.Reflection.MethodInfo Method {get;}
+member NVelocity.Runtime.Parser.Node.AbstractExecutor :: property System.Reflection.PropertyInfo Property {get;}
+member NVelocity.Runtime.Parser.Node.BooleanPropertyExecutor :: ctor (NVelocity.Runtime.IRuntimeLogger r,NVelocity.Util.Introspection.Introspector i,System.Type type,System.String propertyName)
+member NVelocity.Runtime.Parser.Node.EnumValueExecutor :: ctor (NVelocity.Runtime.IRuntimeLogger r,NVelocity.Util.Introspection.Introspector i,System.Type type,System.String propertyName)
+member NVelocity.Runtime.Parser.Node.EnumValueExecutor :: method virtual System.Object Execute(System.Object o)
+member NVelocity.Runtime.Parser.Node.GetExecutor :: ctor (NVelocity.Runtime.IRuntimeLogger r,NVelocity.Util.Introspection.Introspector i,System.Type c,System.String key)
+member NVelocity.Runtime.Parser.Node.GetExecutor :: method virtual System.Object Execute(System.Object o)
+member NVelocity.Runtime.Parser.Node.INode :: method abstract NVelocity.Runtime.Parser.Node.INode GetChild(System.Int32 i)
+member NVelocity.Runtime.Parser.Node.INode :: method abstract System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.INode :: method abstract System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer)
+member NVelocity.Runtime.Parser.Node.INode :: method abstract System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.INode :: method abstract System.Object ChildrenAccept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.INode :: method abstract System.Object Execute(System.Object o,NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.INode :: method abstract System.Object Init(NVelocity.Context.IInternalContextAdapter context,System.Object data)
+member NVelocity.Runtime.Parser.Node.INode :: method abstract System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.INode :: method abstract System.Void AddChild(NVelocity.Runtime.Parser.Node.INode n,System.Int32 i)
+member NVelocity.Runtime.Parser.Node.INode :: method abstract System.Void Close()
+member NVelocity.Runtime.Parser.Node.INode :: method abstract System.Void Open()
+member NVelocity.Runtime.Parser.Node.INode :: property NVelocity.Runtime.Parser.Node.INode Parent {get;set;}
+member NVelocity.Runtime.Parser.Node.INode :: property NVelocity.Runtime.Parser.Token FirstToken {get;}
+member NVelocity.Runtime.Parser.Node.INode :: property NVelocity.Runtime.Parser.Token LastToken {get;}
+member NVelocity.Runtime.Parser.Node.INode :: property System.Boolean IsInvalid {get;set;}
+member NVelocity.Runtime.Parser.Node.INode :: property System.Int32 ChildrenCount {get;}
+member NVelocity.Runtime.Parser.Node.INode :: property System.Int32 Column {get;}
+member NVelocity.Runtime.Parser.Node.INode :: property System.Int32 Info {get;set;}
+member NVelocity.Runtime.Parser.Node.INode :: property System.Int32 Line {get;}
+member NVelocity.Runtime.Parser.Node.INode :: property System.Int32 Type {get;}
+member NVelocity.Runtime.Parser.Node.INode :: property System.String Literal {get;}
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTAddNode node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTAndNode node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTAssignment node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTBlock node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTComment node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTDirective node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTDivNode node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTEQNode node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTElseIfStatement node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTElseStatement node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTExpression node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTFalse node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTGENode node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTGTNode node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTIdentifier node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTIfStatement node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTLENode node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTLTNode node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTMethod node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTModNode node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTMulNode node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTNENode node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTNotNode node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTNumberLiteral node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTObjectArray node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTOrNode node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTReference node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTSetDirective node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTStringLiteral node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTSubtractNode node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTText node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTTrue node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTWord node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.ASTprocess node,System.Object data)
+member NVelocity.Runtime.Parser.Node.IParserVisitor :: method abstract System.Object Visit(NVelocity.Runtime.Parser.Node.SimpleNode node,System.Object data)
+member NVelocity.Runtime.Parser.Node.MathUtil :: ctor ()
+member NVelocity.Runtime.Parser.Node.MathUtil :: method static System.Object Add(System.Type maxType,System.Object left,System.Object right)
+member NVelocity.Runtime.Parser.Node.MathUtil :: method static System.Object Div(System.Type maxType,System.Object left,System.Object right)
+member NVelocity.Runtime.Parser.Node.MathUtil :: method static System.Object Mod(System.Type maxType,System.Object left,System.Object right)
+member NVelocity.Runtime.Parser.Node.MathUtil :: method static System.Object Mult(System.Type maxType,System.Object left,System.Object right)
+member NVelocity.Runtime.Parser.Node.MathUtil :: method static System.Object Sub(System.Type maxType,System.Object left,System.Object right)
+member NVelocity.Runtime.Parser.Node.MathUtil :: method static System.Type ToMaxType(System.Type leftType,System.Type rightType)
+member NVelocity.Runtime.Parser.Node.NodeUtils :: ctor ()
+member NVelocity.Runtime.Parser.Node.NodeUtils :: method static System.String interpolate(System.String argStr,NVelocity.Context.IContext vars)
+member NVelocity.Runtime.Parser.Node.NodeUtils :: method static System.String specialText(NVelocity.Runtime.Parser.Token t)
+member NVelocity.Runtime.Parser.Node.NodeUtils :: method static System.String tokenLiteral(NVelocity.Runtime.Parser.Token t)
+member NVelocity.Runtime.Parser.Node.ObjectComparer :: ctor ()
+member NVelocity.Runtime.Parser.Node.ObjectComparer :: field const System.Int32 Equal = 0
+member NVelocity.Runtime.Parser.Node.ObjectComparer :: field const System.Int32 Greater = 1
+member NVelocity.Runtime.Parser.Node.ObjectComparer :: field const System.Int32 Smaller = -1
+member NVelocity.Runtime.Parser.Node.ObjectComparer :: method System.Int32 Compare(System.Object x,System.Object y)
+member NVelocity.Runtime.Parser.Node.ObjectComparer :: method System.Int32 ComparePrimitive(System.Object x,System.Object y)
+member NVelocity.Runtime.Parser.Node.ObjectComparer :: method System.Object ReType(System.Object value)
+member NVelocity.Runtime.Parser.Node.ObjectComparer :: method static System.Int32 CompareObjects(System.Object x,System.Object y)
+member NVelocity.Runtime.Parser.Node.PropertyExecutor :: ctor (NVelocity.Runtime.IRuntimeLogger r,NVelocity.Util.Introspection.Introspector i,System.Type type,System.String propertyName)
+member NVelocity.Runtime.Parser.Node.PropertyExecutor :: method virtual System.Object Execute(System.Object o)
+member NVelocity.Runtime.Parser.Node.SimpleNode :: ctor (NVelocity.Runtime.Parser.Parser p,System.Int32 i)
+member NVelocity.Runtime.Parser.Node.SimpleNode :: ctor (System.Int32 i)
+member NVelocity.Runtime.Parser.Node.SimpleNode :: field System.Boolean state
+member NVelocity.Runtime.Parser.Node.SimpleNode :: method NVelocity.Runtime.Parser.Node.INode GetChild(System.Int32 i)
+member NVelocity.Runtime.Parser.Node.SimpleNode :: method System.Object ChildrenAccept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.SimpleNode :: method System.String ToString(System.String prefix)
+member NVelocity.Runtime.Parser.Node.SimpleNode :: method System.Void AddChild(NVelocity.Runtime.Parser.Node.INode n,System.Int32 i)
+member NVelocity.Runtime.Parser.Node.SimpleNode :: method System.Void Close()
+member NVelocity.Runtime.Parser.Node.SimpleNode :: method System.Void Dump(System.String prefix)
+member NVelocity.Runtime.Parser.Node.SimpleNode :: method System.Void Open()
+member NVelocity.Runtime.Parser.Node.SimpleNode :: method virtual System.Boolean Evaluate(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.SimpleNode :: method virtual System.Boolean Render(NVelocity.Context.IInternalContextAdapter context,System.IO.TextWriter writer)
+member NVelocity.Runtime.Parser.Node.SimpleNode :: method virtual System.Object Accept(NVelocity.Runtime.Parser.Node.IParserVisitor visitor,System.Object data)
+member NVelocity.Runtime.Parser.Node.SimpleNode :: method virtual System.Object Execute(System.Object o,NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.SimpleNode :: method virtual System.Object Init(NVelocity.Context.IInternalContextAdapter context,System.Object data)
+member NVelocity.Runtime.Parser.Node.SimpleNode :: method virtual System.Object Value(NVelocity.Context.IInternalContextAdapter context)
+member NVelocity.Runtime.Parser.Node.SimpleNode :: property NVelocity.Runtime.Parser.Node.INode Parent {get;set;}
+member NVelocity.Runtime.Parser.Node.SimpleNode :: property NVelocity.Runtime.Parser.Token FirstToken {get;set;}
+member NVelocity.Runtime.Parser.Node.SimpleNode :: property NVelocity.Runtime.Parser.Token LastToken {get;}
+member NVelocity.Runtime.Parser.Node.SimpleNode :: property System.Boolean IsInvalid {get;set;}
+member NVelocity.Runtime.Parser.Node.SimpleNode :: property System.Int32 ChildrenCount {get;}
+member NVelocity.Runtime.Parser.Node.SimpleNode :: property System.Int32 Column {get;}
+member NVelocity.Runtime.Parser.Node.SimpleNode :: property System.Int32 Info {get;set;}
+member NVelocity.Runtime.Parser.Node.SimpleNode :: property System.Int32 Line {get;}
+member NVelocity.Runtime.Parser.Node.SimpleNode :: property System.Int32 Type {get;}
+member NVelocity.Runtime.Parser.Node.SimpleNode :: property System.String Literal {get;}
+member NVelocity.Runtime.Parser.ParseException :: ctor ()
+member NVelocity.Runtime.Parser.ParseException :: ctor (NVelocity.Runtime.Parser.Token currentTokenVal,System.Int32[][] expectedTokenSequencesVal,System.String[] tokenImageVal)
+member NVelocity.Runtime.Parser.ParseException :: ctor (System.String message)
+member NVelocity.Runtime.Parser.ParseException :: field NVelocity.Runtime.Parser.Token currentToken
+member NVelocity.Runtime.Parser.ParseException :: field System.Int32[][] expectedTokenSequences
+member NVelocity.Runtime.Parser.ParseException :: field System.String[] tokenImage
+member NVelocity.Runtime.Parser.ParseException :: property System.String Message {get;}
+member NVelocity.Runtime.Parser.Parser :: ctor (NVelocity.Runtime.IRuntimeServices rs)
+member NVelocity.Runtime.Parser.Parser :: ctor (NVelocity.Runtime.Parser.ICharStream stream)
+member NVelocity.Runtime.Parser.Parser :: ctor (NVelocity.Runtime.Parser.ParserTokenManager tm)
+member NVelocity.Runtime.Parser.Parser :: field NVelocity.Runtime.Parser.ParserTokenManager token_source
+member NVelocity.Runtime.Parser.Parser :: field NVelocity.Runtime.Parser.Token jj_nt
+member NVelocity.Runtime.Parser.Parser :: field NVelocity.Runtime.Parser.Token token
+member NVelocity.Runtime.Parser.Parser :: field System.Boolean lookingAhead
+member NVelocity.Runtime.Parser.Parser :: method NVelocity.Runtime.Parser.Node.SimpleNode Directive()
+member NVelocity.Runtime.Parser.Parser :: method NVelocity.Runtime.Parser.Node.SimpleNode Parse(System.IO.TextReader reader,System.String templateName)
+member NVelocity.Runtime.Parser.Parser :: method NVelocity.Runtime.Parser.Node.SimpleNode Process()
+member NVelocity.Runtime.Parser.Parser :: method NVelocity.Runtime.Parser.ParseException GenerateParseException()
+member NVelocity.Runtime.Parser.Parser :: method NVelocity.Runtime.Parser.Token GetToken(System.Int32 index)
+member NVelocity.Runtime.Parser.Parser :: method System.Boolean IsDirective(System.String directive)
+member NVelocity.Runtime.Parser.Parser :: method System.Void AdditiveExpression()
+member NVelocity.Runtime.Parser.Parser :: method System.Void Assignment()
+member NVelocity.Runtime.Parser.Parser :: method System.Void Comment()
+member NVelocity.Runtime.Parser.Parser :: method System.Void ConditionalAndExpression()
+member NVelocity.Runtime.Parser.Parser :: method System.Void ConditionalOrExpression()
+member NVelocity.Runtime.Parser.Parser :: method System.Void DirectiveArg()
+member NVelocity.Runtime.Parser.Parser :: method System.Void ElseIfStatement()
+member NVelocity.Runtime.Parser.Parser :: method System.Void ElseStatement()
+member NVelocity.Runtime.Parser.Parser :: method System.Void EqualityExpression()
+member NVelocity.Runtime.Parser.Parser :: method System.Void Escape()
+member NVelocity.Runtime.Parser.Parser :: method System.Void EscapedDirective()
+member NVelocity.Runtime.Parser.Parser :: method System.Void Expression()
+member NVelocity.Runtime.Parser.Parser :: method System.Void False()
+member NVelocity.Runtime.Parser.Parser :: method System.Void Identifier()
+member NVelocity.Runtime.Parser.Parser :: method System.Void IfStatement()
+member NVelocity.Runtime.Parser.Parser :: method System.Void IntegerRange()
+member NVelocity.Runtime.Parser.Parser :: method System.Void Method()
+member NVelocity.Runtime.Parser.Parser :: method System.Void MultiplicativeExpression()
+member NVelocity.Runtime.Parser.Parser :: method System.Void NumberLiteral()
+member NVelocity.Runtime.Parser.Parser :: method System.Void ObjectArray()
+member NVelocity.Runtime.Parser.Parser :: method System.Void Parameter()
+member NVelocity.Runtime.Parser.Parser :: method System.Void PrimaryExpression()
+member NVelocity.Runtime.Parser.Parser :: method System.Void ReInit(NVelocity.Runtime.Parser.ICharStream stream)
+member NVelocity.Runtime.Parser.Parser :: method System.Void ReInit(NVelocity.Runtime.Parser.ParserTokenManager tm)
+member NVelocity.Runtime.Parser.Parser :: method System.Void Reference()
+member NVelocity.Runtime.Parser.Parser :: method System.Void RelationalExpression()
+member NVelocity.Runtime.Parser.Parser :: method System.Void SetDirective()
+member NVelocity.Runtime.Parser.Parser :: method System.Void Statement()
+member NVelocity.Runtime.Parser.Parser :: method System.Void StopStatement()
+member NVelocity.Runtime.Parser.Parser :: method System.Void StringLiteral()
+member NVelocity.Runtime.Parser.Parser :: method System.Void Text()
+member NVelocity.Runtime.Parser.Parser :: method System.Void True()
+member NVelocity.Runtime.Parser.Parser :: method System.Void UnaryExpression()
+member NVelocity.Runtime.Parser.Parser :: method System.Void Word()
+member NVelocity.Runtime.Parser.Parser :: property NVelocity.Runtime.Directive.IDirectiveManager Directives {set;}
+member NVelocity.Runtime.Parser.Parser :: property NVelocity.Runtime.Parser.Token NextToken {get;}
+member NVelocity.Runtime.Parser.ParserConstants :: ctor ()
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 ALPHANUM_CHAR = 54
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 ALPHA_CHAR = 53
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 COMMA = 3
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 DEFAULT = 3
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 DIGIT = 48
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 DIRECTIVE = 0
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 DIRECTIVE_CHAR = 51
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 DIRECTIVE_TERMINATOR = 61
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 DIVIDE = 31
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 DOLLAR = 10
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 DOLLARBANG = 11
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 DOT = 57
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 DOUBLEDOT = 4
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 DOUBLE_ESCAPE = 16
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 ELSEIF_DIRECTIVE = 45
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 ELSE_DIRECTIVE = 46
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 END = 43
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 EOF = 0
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 EQUALS = 42
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 ESCAPE = 17
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 ESCAPE_DIRECTIVE = 8
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 FALSE = 26
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 FORMAL_COMMENT = 20
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 HASH = 15
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 IDENTIFIER = 56
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 IDENTIFIER_CHAR = 55
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 IF_DIRECTIVE = 44
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 IN_FORMAL_COMMENT = 7
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 IN_MULTI_LINE_COMMENT = 6
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 IN_SINGLE_LINE_COMMENT = 8
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 LBRACKET = 1
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 LCURLY = 58
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 LETTER = 50
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 LOGICAL_AND = 33
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 LOGICAL_EQUALS = 39
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 LOGICAL_GE = 38
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 LOGICAL_GT = 37
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 LOGICAL_LE = 36
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 LOGICAL_LT = 35
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 LOGICAL_NOT = 41
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 LOGICAL_NOT_EQUALS = 40
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 LOGICAL_OR = 34
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 LPAREN = 5
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 MINUS = 28
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 MODULUS = 32
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 MULTIPLY = 30
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 MULTI_LINE_COMMENT = 21
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 NEWLINE = 27
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 NUMBER_LITERAL = 49
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 PLUS = 29
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 PRE_DIRECTIVE = 4
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 RBRACKET = 2
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 RCURLY = 59
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 REFERENCE = 5
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 REFERENCE_TERMINATOR = 60
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 REFMOD2 = 1
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 REFMOD2_RPAREN = 7
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 REFMODIFIER = 2
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 RPAREN = 6
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 SET_DIRECTIVE = 9
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 SINGLE_LINE_COMMENT = 19
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 STOP_DIRECTIVE = 47
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 STRING_LITERAL = 24
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 TEXT = 18
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 TRUE = 25
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 WHITESPACE = 23
+member NVelocity.Runtime.Parser.ParserConstants :: field const System.Int32 WORD = 52
+member NVelocity.Runtime.Parser.ParserConstants :: field static readonly System.String[] TokenImage
+member NVelocity.Runtime.Parser.ParserTokenManager :: ctor (NVelocity.Runtime.Parser.ICharStream stream)
+member NVelocity.Runtime.Parser.ParserTokenManager :: ctor (NVelocity.Runtime.Parser.ICharStream stream,System.Int32 lexState)
+member NVelocity.Runtime.Parser.ParserTokenManager :: field System.Boolean debugPrint
+member NVelocity.Runtime.Parser.ParserTokenManager :: field System.Boolean inDirective
+member NVelocity.Runtime.Parser.ParserTokenManager :: field System.Boolean inSet
+member NVelocity.Runtime.Parser.ParserTokenManager :: field System.IO.TextWriter debugStream
+member NVelocity.Runtime.Parser.ParserTokenManager :: field static System.Int32[] jjnewLexState
+member NVelocity.Runtime.Parser.ParserTokenManager :: field static System.String[] jjstrLiteralImages
+member NVelocity.Runtime.Parser.ParserTokenManager :: field static System.String[] lexStateNames
+member NVelocity.Runtime.Parser.ParserTokenManager :: method System.Boolean StateStackPop()
+member NVelocity.Runtime.Parser.ParserTokenManager :: method System.Boolean StateStackPush()
+member NVelocity.Runtime.Parser.ParserTokenManager :: method System.Void ClearStateVars()
+member NVelocity.Runtime.Parser.ParserTokenManager :: method System.Void ReInit(NVelocity.Runtime.Parser.ICharStream stream)
+member NVelocity.Runtime.Parser.ParserTokenManager :: method System.Void ReInit(NVelocity.Runtime.Parser.ICharStream stream,System.Int32 lexState)
+member NVelocity.Runtime.Parser.ParserTokenManager :: method System.Void SetDebugStream(System.IO.StreamWriter ds)
+member NVelocity.Runtime.Parser.ParserTokenManager :: method System.Void SwitchTo(System.Int32 lexState)
+member NVelocity.Runtime.Parser.ParserTokenManager :: property NVelocity.Runtime.Parser.Token NextToken {get;}
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 ADD_NODE = 32
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 AND_NODE = 25
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 ASSIGNMENT = 23
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 BLOCK = 10
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 COMMENT = 4
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 DIRECTIVE = 9
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 DIV_NODE = 35
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 ELSE_IF_STATEMENT = 20
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 ELSE_STATEMENT = 19
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 EQ_NODE = 26
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 ESCAPE = 3
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 ESCAPED_DIRECTIVE = 2
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 EXPRESSION = 22
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 FALSE = 16
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 GE_NODE = 31
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 GT_NODE = 29
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 IDENTIFIER = 7
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 IF_STATEMENT = 18
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 INTEGER_RANGE = 12
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 LE_NODE = 30
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 LT_NODE = 28
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 METHOD = 13
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 MOD_NODE = 36
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 MUL_NODE = 34
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 NE_NODE = 27
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 NOT_NODE = 37
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 NUMBER_LITERAL = 5
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 OBJECT_ARRAY = 11
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 OR_NODE = 24
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 PROCESS = 0
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 REFERENCE = 14
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 SET_DIRECTIVE = 21
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 STRING_LITERAL = 6
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 SUBTRACT_NODE = 33
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 TEXT = 17
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 TRUE = 15
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 VOID = 1
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field const System.Int32 WORD = 8
+member NVelocity.Runtime.Parser.ParserTreeConstants :: field static readonly System.String[] NodeName
+member NVelocity.Runtime.Parser.Token :: ctor ()
+member NVelocity.Runtime.Parser.Token :: field NVelocity.Runtime.Parser.Token Next
+member NVelocity.Runtime.Parser.Token :: field NVelocity.Runtime.Parser.Token SpecialToken
+member NVelocity.Runtime.Parser.Token :: field System.Int32 BeginColumn
+member NVelocity.Runtime.Parser.Token :: field System.Int32 BeginLine
+member NVelocity.Runtime.Parser.Token :: field System.Int32 EndColumn
+member NVelocity.Runtime.Parser.Token :: field System.Int32 EndLine
+member NVelocity.Runtime.Parser.Token :: field System.Int32 Kind
+member NVelocity.Runtime.Parser.Token :: field System.String Image
+member NVelocity.Runtime.Parser.Token :: method static NVelocity.Runtime.Parser.Token NewToken(System.Int32 ofKind)
+member NVelocity.Runtime.Parser.Token :: method virtual System.String ToString()
+member NVelocity.Runtime.Parser.TokenMgrError :: ctor ()
+member NVelocity.Runtime.Parser.TokenMgrError :: ctor (System.Boolean EOFSeen,System.Int32 errorLine,System.Int32 errorColumn,System.String errorAfter,System.Char curChar,System.Int32 reason)
+member NVelocity.Runtime.Parser.TokenMgrError :: ctor (System.String message,System.Int32 reason)
+member NVelocity.Runtime.Parser.VelocityCharStream :: ctor (System.IO.TextReader textReader,System.Int32 startLine,System.Int32 startColumn)
+member NVelocity.Runtime.Parser.VelocityCharStream :: ctor (System.IO.TextReader textReader,System.Int32 startLine,System.Int32 startColumn,System.Int32 bufferSize)
+member NVelocity.Runtime.Parser.VelocityCharStream :: field System.Int32 bufferPosition
+member NVelocity.Runtime.Parser.VelocityCharStream :: field const System.Boolean staticFlag = false
+member NVelocity.Runtime.Parser.VelocityCharStream :: method System.Boolean BeginToken()
+member NVelocity.Runtime.Parser.VelocityCharStream :: method System.Boolean ReadChar()
+member NVelocity.Runtime.Parser.VelocityCharStream :: method System.Char[] GetSuffix(System.Int32 len)
+member NVelocity.Runtime.Parser.VelocityCharStream :: method System.String GetImage()
+member NVelocity.Runtime.Parser.VelocityCharStream :: method System.Void AdjustBeginLineColumn(System.Int32 newLine,System.Int32 newCol)
+member NVelocity.Runtime.Parser.VelocityCharStream :: method System.Void Backup(System.Int32 amount)
+member NVelocity.Runtime.Parser.VelocityCharStream :: method System.Void Done()
+member NVelocity.Runtime.Parser.VelocityCharStream :: method System.Void ReInit(System.IO.TextReader textReader,System.Int32 startLine,System.Int32 startColumn)
+member NVelocity.Runtime.Parser.VelocityCharStream :: method System.Void ReInit(System.IO.TextReader textReader,System.Int32 startLine,System.Int32 startColumn,System.Int32 bufferSize)
+member NVelocity.Runtime.Parser.VelocityCharStream :: property System.Boolean CurrentCharacterAvailable {get;}
+member NVelocity.Runtime.Parser.VelocityCharStream :: property System.Char CurrentCharacter {get;}
+member NVelocity.Runtime.Parser.VelocityCharStream :: property System.Int32 BeginColumn {get;}
+member NVelocity.Runtime.Parser.VelocityCharStream :: property System.Int32 BeginLine {get;}
+member NVelocity.Runtime.Parser.VelocityCharStream :: property System.Int32 Column {get;}
+member NVelocity.Runtime.Parser.VelocityCharStream :: property System.Int32 EndColumn {get;}
+member NVelocity.Runtime.Parser.VelocityCharStream :: property System.Int32 EndLine {get;}
+member NVelocity.Runtime.Parser.VelocityCharStream :: property System.Int32 Line {get;}
+member NVelocity.Runtime.Resource.ContentResource :: ctor ()
+member NVelocity.Runtime.Resource.ContentResource :: method virtual System.Boolean Process()
+member NVelocity.Runtime.Resource.IResourceManager :: method abstract NVelocity.Runtime.Resource.Resource GetResource(System.String resourceName,NVelocity.Runtime.Resource.ResourceType resourceType,System.String encoding)
+member NVelocity.Runtime.Resource.IResourceManager :: method abstract System.String GetLoaderNameForResource(System.String resourceName)
+member NVelocity.Runtime.Resource.IResourceManager :: method abstract System.Void Initialize(NVelocity.Runtime.IRuntimeServices rs)
+member NVelocity.Runtime.Resource.Loader.AssemblyRelativeResourceLoader :: ctor ()
+member NVelocity.Runtime.Resource.Loader.AssemblyRelativeResourceLoader :: method virtual System.Boolean IsSourceModified(NVelocity.Runtime.Resource.Resource resource)
+member NVelocity.Runtime.Resource.Loader.AssemblyRelativeResourceLoader :: method virtual System.IO.Stream GetResourceStream(System.String templateName)
+member NVelocity.Runtime.Resource.Loader.AssemblyRelativeResourceLoader :: method virtual System.Int64 GetLastModified(NVelocity.Runtime.Resource.Resource resource)
+member NVelocity.Runtime.Resource.Loader.AssemblyRelativeResourceLoader :: method virtual System.Void Init(Commons.Collections.ExtendedProperties configuration)
+member NVelocity.Runtime.Resource.Loader.AssemblyResourceLoader :: ctor ()
+member NVelocity.Runtime.Resource.Loader.AssemblyResourceLoader :: method virtual System.Boolean IsSourceModified(NVelocity.Runtime.Resource.Resource resource)
+member NVelocity.Runtime.Resource.Loader.AssemblyResourceLoader :: method virtual System.IO.Stream GetResourceStream(System.String templateName)
+member NVelocity.Runtime.Resource.Loader.AssemblyResourceLoader :: method virtual System.Int64 GetLastModified(NVelocity.Runtime.Resource.Resource resource)
+member NVelocity.Runtime.Resource.Loader.AssemblyResourceLoader :: method virtual System.Void Init(Commons.Collections.ExtendedProperties configuration)
+member NVelocity.Runtime.Resource.Loader.FileResourceLoader :: ctor ()
+member NVelocity.Runtime.Resource.Loader.FileResourceLoader :: method virtual System.Boolean IsSourceModified(NVelocity.Runtime.Resource.Resource resource)
+member NVelocity.Runtime.Resource.Loader.FileResourceLoader :: method virtual System.IO.Stream GetResourceStream(System.String templateName)
+member NVelocity.Runtime.Resource.Loader.FileResourceLoader :: method virtual System.Int64 GetLastModified(NVelocity.Runtime.Resource.Resource resource)
+member NVelocity.Runtime.Resource.Loader.FileResourceLoader :: method virtual System.Void Init(Commons.Collections.ExtendedProperties configuration)
+member NVelocity.Runtime.Resource.Loader.ResourceLoader :: method System.Void CommonInit(NVelocity.Runtime.IRuntimeServices rs,Commons.Collections.ExtendedProperties configuration)
+member NVelocity.Runtime.Resource.Loader.ResourceLoader :: method abstract System.Boolean IsSourceModified(NVelocity.Runtime.Resource.Resource resource)
+member NVelocity.Runtime.Resource.Loader.ResourceLoader :: method abstract System.IO.Stream GetResourceStream(System.String source)
+member NVelocity.Runtime.Resource.Loader.ResourceLoader :: method abstract System.Int64 GetLastModified(NVelocity.Runtime.Resource.Resource resource)
+member NVelocity.Runtime.Resource.Loader.ResourceLoader :: method abstract System.Void Init(Commons.Collections.ExtendedProperties configuration)
+member NVelocity.Runtime.Resource.Loader.ResourceLoader :: property System.Boolean CachingOn {get;set;}
+member NVelocity.Runtime.Resource.Loader.ResourceLoader :: property System.Int64 ModificationCheckInterval {get;set;}
+member NVelocity.Runtime.Resource.Loader.ResourceLoader :: property System.String ClassName {get;}
+member NVelocity.Runtime.Resource.Loader.ResourceLoaderFactory :: ctor ()
+member NVelocity.Runtime.Resource.Loader.ResourceLoaderFactory :: method static NVelocity.Runtime.Resource.Loader.ResourceLoader getLoader(NVelocity.Runtime.IRuntimeServices rs,System.String loaderClassName)
+member NVelocity.Runtime.Resource.Resource :: method System.Boolean IsSourceModified()
+member NVelocity.Runtime.Resource.Resource :: method System.Boolean RequiresChecking()
+member NVelocity.Runtime.Resource.Resource :: method System.Void Touch()
+member NVelocity.Runtime.Resource.Resource :: method abstract System.Boolean Process()
+member NVelocity.Runtime.Resource.Resource :: property NVelocity.Runtime.IRuntimeServices RuntimeServices {set;}
+member NVelocity.Runtime.Resource.Resource :: property NVelocity.Runtime.Resource.Loader.ResourceLoader ResourceLoader {get;set;}
+member NVelocity.Runtime.Resource.Resource :: property System.Int64 LastModified {get;set;}
+member NVelocity.Runtime.Resource.Resource :: property System.Int64 ModificationCheckInterval {set;}
+member NVelocity.Runtime.Resource.Resource :: property System.Object Data {get;set;}
+member NVelocity.Runtime.Resource.Resource :: property System.String Encoding {get;set;}
+member NVelocity.Runtime.Resource.Resource :: property System.String Name {get;set;}
+member NVelocity.Runtime.Resource.ResourceCache :: method abstract NVelocity.Runtime.Resource.Resource get(System.Object resourceKey)
+member NVelocity.Runtime.Resource.ResourceCache :: method abstract NVelocity.Runtime.Resource.Resource put(System.Object resourceKey,NVelocity.Runtime.Resource.Resource resource)
+member NVelocity.Runtime.Resource.ResourceCache :: method abstract NVelocity.Runtime.Resource.Resource remove(System.Object resourceKey)
+member NVelocity.Runtime.Resource.ResourceCache :: method abstract System.Collections.IEnumerator enumerateKeys()
+member NVelocity.Runtime.Resource.ResourceCache :: method abstract System.Void initialize(NVelocity.Runtime.IRuntimeServices rs)
+member NVelocity.Runtime.Resource.ResourceCacheImpl :: ctor ()
+member NVelocity.Runtime.Resource.ResourceCacheImpl :: method NVelocity.Runtime.Resource.Resource get(System.Object key)
+member NVelocity.Runtime.Resource.ResourceCacheImpl :: method NVelocity.Runtime.Resource.Resource put(System.Object key,NVelocity.Runtime.Resource.Resource value)
+member NVelocity.Runtime.Resource.ResourceCacheImpl :: method NVelocity.Runtime.Resource.Resource remove(System.Object key)
+member NVelocity.Runtime.Resource.ResourceCacheImpl :: method System.Collections.IEnumerator enumerateKeys()
+member NVelocity.Runtime.Resource.ResourceCacheImpl :: method System.Void initialize(NVelocity.Runtime.IRuntimeServices rs)
+member NVelocity.Runtime.Resource.ResourceFactory :: ctor ()
+member NVelocity.Runtime.Resource.ResourceFactory :: method static NVelocity.Runtime.Resource.Resource GetResource(System.String resourceName,NVelocity.Runtime.Resource.ResourceType resourceType)
+member NVelocity.Runtime.Resource.ResourceManagerImpl :: ctor ()
+member NVelocity.Runtime.Resource.ResourceManagerImpl :: method NVelocity.Runtime.Resource.Resource GetResource(System.String resourceName,NVelocity.Runtime.Resource.ResourceType resourceType)
+member NVelocity.Runtime.Resource.ResourceManagerImpl :: method NVelocity.Runtime.Resource.Resource GetResource(System.String resourceName,NVelocity.Runtime.Resource.ResourceType resourceType,System.String encoding)
+member NVelocity.Runtime.Resource.ResourceManagerImpl :: method System.String GetLoaderNameForResource(System.String resourceName)
+member NVelocity.Runtime.Resource.ResourceManagerImpl :: method System.Void Initialize(NVelocity.Runtime.IRuntimeServices rs)
+member NVelocity.Runtime.Resource.ResourceType :: field System.Int32 value__
+member NVelocity.Runtime.Resource.ResourceType :: field const NVelocity.Runtime.Resource.ResourceType Content = 2
+member NVelocity.Runtime.Resource.ResourceType :: field const NVelocity.Runtime.Resource.ResourceType Template = 1
+member NVelocity.Runtime.RuntimeConstants :: field const System.Int32 NUMBER_OF_PARSERS = 40
+member NVelocity.Runtime.RuntimeConstants :: field const System.String COUNTER_INITIAL_VALUE = "directive.foreach.counter.initial.value"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String COUNTER_NAME = "directive.foreach.counter.name"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String DEBUG_PREFIX = " [debug] "
+member NVelocity.Runtime.RuntimeConstants :: field const System.String DEFAULT_RUNTIME_DIRECTIVES = "NVelocity.Runtime.Defaults.directive.properties"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String DEFAULT_RUNTIME_PROPERTIES = "NVelocity.Runtime.Defaults.nvelocity.properties"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String ENCODING_DEFAULT = "ISO-8859-1"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String ERRORMSG_END = "directive.include.output.errormsg.end"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String ERRORMSG_START = "directive.include.output.errormsg.start"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String ERROR_PREFIX = " [error] "
+member NVelocity.Runtime.RuntimeConstants :: field const System.String FILE_RESOURCE_LOADER_CACHE = "file.resource.loader.cache"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String FILE_RESOURCE_LOADER_PATH = "file.resource.loader.path"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String INFO_PREFIX = "  [info] "
+member NVelocity.Runtime.RuntimeConstants :: field const System.String INPUT_ENCODING = "input.encoding"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String INTERPOLATE_STRINGLITERALS = "runtime.interpolate.string.literals"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String OUTPUT_ENCODING = "output.encoding"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String PARSER_POOL_SIZE = "parser.pool.size"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String PARSE_DIRECTIVE_MAXDEPTH = "directive.parse.max.depth"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String RESOURCE_LOADER = "resource.loader"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String RESOURCE_MANAGER_CACHE_CLASS = "resource.manager.cache.class"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String RESOURCE_MANAGER_CLASS = "resource.manager.class"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String RESOURCE_MANAGER_DEFAULTCACHE_SIZE = "resource.manager.defaultcache.size"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String RESOURCE_MANAGER_LOGWHENFOUND = "resource.manager.logwhenfound"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String RUNTIME_LOG = "runtime.log"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String RUNTIME_LOG_ERROR_STACKTRACE = "runtime.log.error.stacktrace"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String RUNTIME_LOG_INFO_STACKTRACE = "runtime.log.info.stacktrace"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String RUNTIME_LOG_LOGSYSTEM = "runtime.log.logsystem"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String RUNTIME_LOG_LOGSYSTEM_CLASS = "runtime.log.logsystem.class"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String RUNTIME_LOG_REFERENCE_LOG_INVALID = "runtime.log.invalid.references"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String RUNTIME_LOG_WARN_STACKTRACE = "runtime.log.warn.stacktrace"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String UBERSPECT_CLASSNAME = "runtime.introspector.uberspect"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String UNKNOWN_PREFIX = " [unknown] "
+member NVelocity.Runtime.RuntimeConstants :: field const System.String VM_CONTEXT_LOCALSCOPE = "velocimacro.context.localscope"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String VM_LIBRARY = "velocimacro.library"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String VM_LIBRARY_AUTORELOAD = "velocimacro.library.autoreload"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String VM_MESSAGES_ON = "velocimacro.messages.on"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String VM_PERM_ALLOW_INLINE = "velocimacro.permissions.allow.inline"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String VM_PERM_ALLOW_INLINE_REPLACE_GLOBAL = "velocimacro.permissions.allow.inline.to.replace.global"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String VM_PERM_INLINE_LOCAL = "velocimacro.permissions.allow.inline.local.scope"
+member NVelocity.Runtime.RuntimeConstants :: field const System.String WARN_PREFIX = "  [warn] "
+member NVelocity.Runtime.RuntimeException :: ctor (System.Runtime.Serialization.SerializationInfo info,System.Runtime.Serialization.StreamingContext context)
+member NVelocity.Runtime.RuntimeException :: ctor (System.String message)
+member NVelocity.Runtime.RuntimeException :: ctor (System.String message,System.Exception innerException)
+member NVelocity.Runtime.RuntimeInstance :: ctor ()
+member NVelocity.Runtime.RuntimeInstance :: method NVelocity.Runtime.Directive.Directive GetVelocimacro(System.String vmName,System.String templateName)
+member NVelocity.Runtime.RuntimeInstance :: method NVelocity.Runtime.Parser.Node.SimpleNode Parse(System.IO.TextReader reader,System.String templateName)
+member NVelocity.Runtime.RuntimeInstance :: method NVelocity.Runtime.Parser.Node.SimpleNode Parse(System.IO.TextReader reader,System.String templateName,System.Boolean dumpNamespace)
+member NVelocity.Runtime.RuntimeInstance :: method NVelocity.Runtime.Parser.Parser CreateNewParser()
+member NVelocity.Runtime.RuntimeInstance :: method NVelocity.Runtime.Resource.ContentResource GetContent(System.String name)
+member NVelocity.Runtime.RuntimeInstance :: method NVelocity.Runtime.Resource.ContentResource GetContent(System.String name,System.String encoding)
+member NVelocity.Runtime.RuntimeInstance :: method NVelocity.Template GetTemplate(System.String name)
+member NVelocity.Runtime.RuntimeInstance :: method NVelocity.Template GetTemplate(System.String name,System.String encoding)
+member NVelocity.Runtime.RuntimeInstance :: method System.Boolean AddVelocimacro(System.String name,System.String macro,System.String[] argArray,System.String sourceTemplate)
+member NVelocity.Runtime.RuntimeInstance :: method System.Boolean DumpVMNamespace(System.String ns)
+member NVelocity.Runtime.RuntimeInstance :: method System.Boolean GetBoolean(System.String key,System.Boolean def)
+member NVelocity.Runtime.RuntimeInstance :: method System.Boolean IsVelocimacro(System.String vmName,System.String templateName)
+member NVelocity.Runtime.RuntimeInstance :: method System.Int32 GetInt(System.String key)
+member NVelocity.Runtime.RuntimeInstance :: method System.Int32 GetInt(System.String key,System.Int32 defaultValue)
+member NVelocity.Runtime.RuntimeInstance :: method System.Object GetApplicationAttribute(System.Object key)
+member NVelocity.Runtime.RuntimeInstance :: method System.Object GetProperty(System.String key)
+member NVelocity.Runtime.RuntimeInstance :: method System.Object SetApplicationAttribute(System.Object key,System.Object o)
+member NVelocity.Runtime.RuntimeInstance :: method System.String GetLoaderNameForResource(System.String resourceName)
+member NVelocity.Runtime.RuntimeInstance :: method System.String GetString(System.String key)
+member NVelocity.Runtime.RuntimeInstance :: method System.String GetString(System.String key,System.String defaultValue)
+member NVelocity.Runtime.RuntimeInstance :: method System.Void AddProperty(System.String key,System.Object value)
+member NVelocity.Runtime.RuntimeInstance :: method System.Void ClearProperty(System.String key)
+member NVelocity.Runtime.RuntimeInstance :: method System.Void Debug(System.Object message)
+member NVelocity.Runtime.RuntimeInstance :: method System.Void Error(System.Object message)
+member NVelocity.Runtime.RuntimeInstance :: method System.Void Info(System.Object message)
+member NVelocity.Runtime.RuntimeInstance :: method System.Void Init()
+member NVelocity.Runtime.RuntimeInstance :: method System.Void Init(Commons.Collections.ExtendedProperties p)
+member NVelocity.Runtime.RuntimeInstance :: method System.Void Init(System.String configurationFile)
+member NVelocity.Runtime.RuntimeInstance :: method System.Void SetProperty(System.String key,System.Object value)
+member NVelocity.Runtime.RuntimeInstance :: method System.Void Warn(System.Object message)
+member NVelocity.Runtime.RuntimeInstance :: property Commons.Collections.ExtendedProperties Configuration {get;set;}
+member NVelocity.Runtime.RuntimeInstance :: property NVelocity.Util.Introspection.IUberspect Uberspect {get;}
+member NVelocity.Runtime.RuntimeInstance :: property NVelocity.Util.Introspection.Introspector Introspector {get;}
+member NVelocity.Runtime.RuntimeSingleton :: ctor ()
+member NVelocity.Runtime.RuntimeSingleton :: method static NVelocity.Runtime.Directive.Directive GetVelocimacro(System.String vmName,System.String templateName)
+member NVelocity.Runtime.RuntimeSingleton :: method static NVelocity.Runtime.Parser.Node.SimpleNode Parse(System.IO.TextReader reader,System.String templateName)
+member NVelocity.Runtime.RuntimeSingleton :: method static NVelocity.Runtime.Parser.Node.SimpleNode Parse(System.IO.TextReader reader,System.String templateName,System.Boolean dumpNamespace)
+member NVelocity.Runtime.RuntimeSingleton :: method static NVelocity.Runtime.Resource.ContentResource GetContent(System.String name)
+member NVelocity.Runtime.RuntimeSingleton :: method static NVelocity.Runtime.Resource.ContentResource GetContent(System.String name,System.String encoding)
+member NVelocity.Runtime.RuntimeSingleton :: method static NVelocity.Template GetTemplate(System.String name)
+member NVelocity.Runtime.RuntimeSingleton :: method static NVelocity.Template GetTemplate(System.String name,System.String encoding)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Boolean AddVelocimacro(System.String name,System.String macro,System.String[] argArray,System.String sourceTemplate)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Boolean DumpVMNamespace(System.String ns)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Boolean GetBoolean(System.String key,System.Boolean def)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Boolean IsVelocimacro(System.String vmName,System.String templateName)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Int32 GetInt(System.String key)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Int32 GetInt(System.String key,System.Int32 defaultValue)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Object GetApplicationAttribute(System.Object key)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Object GetProperty(System.String key)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.String GetLoaderNameForResource(System.String resourceName)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.String GetString(System.String key)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.String getString(System.String key,System.String defaultValue)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Void AddProperty(System.String key,System.Object value)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Void ClearProperty(System.String key)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Void Debug(System.Object message)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Void Error(System.Object message)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Void Info(System.Object message)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Void Init()
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Void Init(Commons.Collections.ExtendedProperties p)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Void Init(System.String configurationFile)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Void SetProperty(System.String key,System.Object value)
+member NVelocity.Runtime.RuntimeSingleton :: method static System.Void Warn(System.Object message)
+member NVelocity.Runtime.RuntimeSingleton :: property static Commons.Collections.ExtendedProperties Configuration {get;set;}
+member NVelocity.Runtime.RuntimeSingleton :: property static NVelocity.Runtime.IRuntimeServices RuntimeServices {get;}
+member NVelocity.Runtime.RuntimeSingleton :: property static NVelocity.Runtime.RuntimeInstance RuntimeInstance {get;}
+member NVelocity.Runtime.RuntimeSingleton :: property static NVelocity.Util.Introspection.Introspector Introspector {get;}
+member NVelocity.Runtime.VelocimacroFactory :: ctor (NVelocity.Runtime.IRuntimeServices rs)
+member NVelocity.Runtime.VelocimacroFactory :: method NVelocity.Runtime.Directive.Directive GetVelocimacro(System.String vmName,System.String sourceTemplate)
+member NVelocity.Runtime.VelocimacroFactory :: method System.Boolean AddVelocimacro(System.String name,System.String macroBody,System.String[] argArray,System.String sourceTemplate)
+member NVelocity.Runtime.VelocimacroFactory :: method System.Boolean DumpVMNamespace(System.String ns)
+member NVelocity.Runtime.VelocimacroFactory :: method System.Boolean IsVelocimacro(System.String vm,System.String sourceTemplate)
+member NVelocity.Runtime.VelocimacroFactory :: method System.Void InitVelocimacro()
+member NVelocity.Runtime.VelocimacroManager :: method NVelocity.Runtime.Directive.VelocimacroProxy get(System.String vmName,System.String ns)
+member NVelocity.Runtime.VelocimacroManager :: method System.Boolean AddVM(System.String vmName,System.String macroBody,System.String[] argArray,System.String ns)
+member NVelocity.Runtime.VelocimacroManager :: method System.Boolean DumpNamespace(System.String ns)
+member NVelocity.Runtime.VelocimacroManager :: method System.String GetLibraryName(System.String vmName,System.String ns)
+member NVelocity.Runtime.VelocimacroManager :: property System.Boolean NamespaceUsage {set;}
+member NVelocity.Runtime.VelocimacroManager :: property System.Boolean RegisterFromLib {set;}
+member NVelocity.Runtime.VelocimacroManager :: property System.Boolean TemplateLocalInlineVM {set;}
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTAddNode node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTAndNode node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTAssignment node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTBlock node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTComment node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTDirective node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTDivNode node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTEQNode node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTElseIfStatement node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTElseStatement node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTExpression node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTFalse node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTGENode node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTGTNode node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTIdentifier node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTIfStatement node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTLENode node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTLTNode node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTMap node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTMethod node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTModNode node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTMulNode node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTNENode node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTNotNode node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTNumberLiteral node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTObjectArray node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTOrNode node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTReference node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTSetDirective node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTStringLiteral node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTSubtractNode node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTText node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTTrue node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTWord node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTprocess node,System.Object data)
+member NVelocity.Runtime.Visitor.BaseVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.SimpleNode node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: ctor ()
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTAddNode node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTAndNode node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTAssignment node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTBlock node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTDirective node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTDivNode node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTEQNode node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTElseIfStatement node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTElseStatement node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTExpression node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTFalse node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTGENode node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTGTNode node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTIdentifier node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTIfStatement node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTLENode node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTLTNode node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTMethod node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTModNode node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTMulNode node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTNENode node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTNotNode node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTNumberLiteral node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTObjectArray node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTOrNode node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTReference node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTSetDirective node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTStringLiteral node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTSubtractNode node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTText node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTTrue node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTWord node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTprocess node,System.Object data)
+member NVelocity.Runtime.Visitor.NodeViewMode :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.SimpleNode node,System.Object data)
+member NVelocity.Runtime.Visitor.VMReferenceMungeVisitor :: ctor (System.Collections.Hashtable map)
+member NVelocity.Runtime.Visitor.VMReferenceMungeVisitor :: method virtual System.Object Visit(NVelocity.Runtime.Parser.Node.ASTReference node,System.Object data)
+member NVelocity.SupportClass :: ctor ()
+member NVelocity.SupportClass :: method static System.Byte[] ToByteArray(System.SByte[] sbyteArray)
+member NVelocity.SupportClass :: method static System.Globalization.DateTimeFormatInfo GetDateTimeFormatInstance(System.Int32 dateStyle,System.Int32 timeStyle,System.Globalization.CultureInfo culture)
+member NVelocity.SupportClass :: method static System.Int64 FileLength(System.IO.FileInfo file)
+member NVelocity.SupportClass :: method static System.Object CreateNewInstance(System.Type classType)
+member NVelocity.SupportClass :: method static System.Object PutElement(System.Collections.Hashtable hashTable,System.Object key,System.Object newValue)
+member NVelocity.SupportClass :: method static System.SByte[] ToSByteArray(System.Byte[] byteArray)
+member NVelocity.SupportClass :: method static System.String FormatDateTime(System.Globalization.DateTimeFormatInfo format,System.DateTime date)
+member NVelocity.SupportClass :: method static System.Void WriteStackTrace(System.Exception throwable,System.IO.TextWriter stream)
+member NVelocity.SupportClass+DateTimeFormatManager :: ctor ()
+member NVelocity.SupportClass+DateTimeFormatManager :: field static NVelocity.SupportClass+DateTimeFormatManager+DateTimeFormatHashTable manager
+member NVelocity.SupportClass+DateTimeFormatManager+DateTimeFormatHashTable :: ctor ()
+member NVelocity.SupportClass+DateTimeFormatManager+DateTimeFormatHashTable :: method System.String GetDateFormatPattern(System.Globalization.DateTimeFormatInfo format)
+member NVelocity.SupportClass+DateTimeFormatManager+DateTimeFormatHashTable :: method System.String GetTimeFormatPattern(System.Globalization.DateTimeFormatInfo format)
+member NVelocity.SupportClass+DateTimeFormatManager+DateTimeFormatHashTable :: method System.Void SetDateFormatPattern(System.Globalization.DateTimeFormatInfo format,System.String newPattern)
+member NVelocity.SupportClass+DateTimeFormatManager+DateTimeFormatHashTable :: method System.Void SetTimeFormatPattern(System.Globalization.DateTimeFormatInfo format,System.String newPattern)
+member NVelocity.SupportClass+TextNumberFormat :: ctor ()
+member NVelocity.SupportClass+TextNumberFormat :: method System.String FormatDouble(System.Double number)
+member NVelocity.SupportClass+TextNumberFormat :: method System.String FormatLong(System.Int64 number)
+member NVelocity.SupportClass+TextNumberFormat :: method static NVelocity.SupportClass+TextNumberFormat GetTextNumberCurrencyInstance()
+member NVelocity.SupportClass+TextNumberFormat :: method static NVelocity.SupportClass+TextNumberFormat GetTextNumberCurrencyInstance(System.Globalization.CultureInfo culture)
+member NVelocity.SupportClass+TextNumberFormat :: method static NVelocity.SupportClass+TextNumberFormat GetTextNumberInstance()
+member NVelocity.SupportClass+TextNumberFormat :: method static NVelocity.SupportClass+TextNumberFormat GetTextNumberInstance(System.Globalization.CultureInfo culture)
+member NVelocity.SupportClass+TextNumberFormat :: method static NVelocity.SupportClass+TextNumberFormat GetTextNumberPercentInstance()
+member NVelocity.SupportClass+TextNumberFormat :: method static NVelocity.SupportClass+TextNumberFormat GetTextNumberPercentInstance(System.Globalization.CultureInfo culture)
+member NVelocity.SupportClass+TextNumberFormat :: method static System.Globalization.CultureInfo[] GetAvailableCultures()
+member NVelocity.SupportClass+TextNumberFormat :: method virtual System.Boolean Equals(System.Object textNumberObject)
+member NVelocity.SupportClass+TextNumberFormat :: method virtual System.Int32 GetHashCode()
+member NVelocity.SupportClass+TextNumberFormat :: property System.Boolean GroupingUsed {get;set;}
+member NVelocity.SupportClass+TextNumberFormat :: property System.Int32 Digits {get;set;}
+member NVelocity.Template :: ctor ()
+member NVelocity.Template :: method System.Void InitDocument()
+member NVelocity.Template :: method System.Void Merge(NVelocity.Context.IContext context,System.IO.TextWriter writer)
+member NVelocity.Template :: method virtual System.Boolean Process()
+member NVelocity.Tool.DataInfo :: ctor (System.String key,System.String type,System.String value)
+member NVelocity.Tool.DataInfo :: field static readonly System.String TYPE_BOOLEAN
+member NVelocity.Tool.DataInfo :: field static readonly System.String TYPE_NUMBER
+member NVelocity.Tool.DataInfo :: field static readonly System.String TYPE_STRING
+member NVelocity.Tool.DataInfo :: method System.Object getInstance(System.Object initData)
+member NVelocity.Tool.DataInfo :: property System.String Classname {get;}
+member NVelocity.Tool.DataInfo :: property System.String Key {get;}
+member NVelocity.Tool.IToolInfo :: method abstract System.Object getInstance(System.Object initData)
+member NVelocity.Tool.IToolInfo :: property System.String Classname {get;}
+member NVelocity.Tool.IToolInfo :: property System.String Key {get;}
+member NVelocity.Tool.ToolLoader :: ctor ()
+member NVelocity.Tool.ToolLoader :: method System.Object Load(System.String className)
+member NVelocity.Util.Introspection.AmbiguousException :: ctor (System.Runtime.Serialization.SerializationInfo info,System.Runtime.Serialization.StreamingContext context)
+member NVelocity.Util.Introspection.AmbiguousException :: ctor (System.String message)
+member NVelocity.Util.Introspection.AmbiguousException :: ctor (System.String message,System.Exception innerException)
+member NVelocity.Util.Introspection.ClassMap :: ctor ()
+member NVelocity.Util.Introspection.ClassMap :: ctor (System.Type type)
+member NVelocity.Util.Introspection.ClassMap :: method System.Reflection.MethodInfo FindMethod(System.String name,System.Object[] parameters)
+member NVelocity.Util.Introspection.ClassMap :: method System.Reflection.PropertyInfo FindProperty(System.String name)
+member NVelocity.Util.Introspection.IUberspect :: method abstract NVelocity.Util.Introspection.IVelMethod GetMethod(System.Object obj,System.String method,System.Object[] args,NVelocity.Util.Introspection.Info info)
+member NVelocity.Util.Introspection.IUberspect :: method abstract NVelocity.Util.Introspection.IVelPropertyGet GetPropertyGet(System.Object obj,System.String identifier,NVelocity.Util.Introspection.Info info)
+member NVelocity.Util.Introspection.IUberspect :: method abstract NVelocity.Util.Introspection.IVelPropertySet GetPropertySet(System.Object obj,System.String identifier,System.Object arg,NVelocity.Util.Introspection.Info info)
+member NVelocity.Util.Introspection.IUberspect :: method abstract System.Void Init()
+member NVelocity.Util.Introspection.IVelMethod :: method abstract System.Object Invoke(System.Object o,System.Object[] paramsRenamed)
+member NVelocity.Util.Introspection.IVelMethod :: property System.Boolean Cacheable {get;}
+member NVelocity.Util.Introspection.IVelMethod :: property System.String MethodName {get;}
+member NVelocity.Util.Introspection.IVelMethod :: property System.Type ReturnType {get;}
+member NVelocity.Util.Introspection.IVelPropertyGet :: method abstract System.Object Invoke(System.Object o)
+member NVelocity.Util.Introspection.IVelPropertyGet :: property System.Boolean Cacheable {get;}
+member NVelocity.Util.Introspection.IVelPropertyGet :: property System.String MethodName {get;}
+member NVelocity.Util.Introspection.IVelPropertySet :: method abstract System.Object Invoke(System.Object o,System.Object arg)
+member NVelocity.Util.Introspection.IVelPropertySet :: property System.Boolean Cacheable {get;}
+member NVelocity.Util.Introspection.IVelPropertySet :: property System.String MethodName {get;}
+member NVelocity.Util.Introspection.Info :: ctor (System.String source,System.Int32 line,System.Int32 column)
+member NVelocity.Util.Introspection.Info :: method virtual System.String ToString()
+member NVelocity.Util.Introspection.Info :: property System.Int32 Column {get;}
+member NVelocity.Util.Introspection.Info :: property System.Int32 Line {get;}
+member NVelocity.Util.Introspection.Info :: property System.String TemplateName {get;}
+member NVelocity.Util.Introspection.IntrospectionCacheData :: ctor ()
+member NVelocity.Util.Introspection.IntrospectionCacheData :: ctor (System.Type contextData,System.Object thingy)
+member NVelocity.Util.Introspection.IntrospectionCacheData :: field System.Object Thingy
+member NVelocity.Util.Introspection.IntrospectionCacheData :: field System.Type ContextData
+member NVelocity.Util.Introspection.Introspector :: ctor (NVelocity.Runtime.IRuntimeLogger r)
+member NVelocity.Util.Introspection.Introspector :: method virtual System.Reflection.MethodInfo GetMethod(System.Type c,System.String name,System.Object[] parameters)
+member NVelocity.Util.Introspection.Introspector :: method virtual System.Reflection.PropertyInfo GetProperty(System.Type c,System.String name)
+member NVelocity.Util.Introspection.IntrospectorBase :: method virtual System.Reflection.MethodInfo GetMethod(System.Type c,System.String name,System.Object[] parameters)
+member NVelocity.Util.Introspection.IntrospectorBase :: method virtual System.Reflection.PropertyInfo GetProperty(System.Type c,System.String name)
+member NVelocity.Util.Introspection.MethodMap :: ctor ()
+member NVelocity.Util.Introspection.MethodMap :: method System.Collections.IList Get(System.String key)
+member NVelocity.Util.Introspection.MethodMap :: method System.Reflection.MethodInfo Find(System.String methodName,System.Object[] args)
+member NVelocity.Util.Introspection.MethodMap :: method System.Void Add(System.Reflection.MethodInfo method)
+member NVelocity.Util.Introspection.UberspectImpl :: ctor ()
+member NVelocity.Util.Introspection.UberspectImpl :: method NVelocity.Util.Introspection.IVelMethod GetMethod(System.Object obj,System.String methodName,System.Object[] args,NVelocity.Util.Introspection.Info i)
+member NVelocity.Util.Introspection.UberspectImpl :: method NVelocity.Util.Introspection.IVelPropertyGet GetPropertyGet(System.Object obj,System.String identifier,NVelocity.Util.Introspection.Info i)
+member NVelocity.Util.Introspection.UberspectImpl :: method NVelocity.Util.Introspection.IVelPropertySet GetPropertySet(System.Object obj,System.String identifier,System.Object arg,NVelocity.Util.Introspection.Info i)
+member NVelocity.Util.Introspection.UberspectImpl :: method System.Void Init()
+member NVelocity.Util.Introspection.UberspectImpl :: property NVelocity.Runtime.IRuntimeLogger RuntimeLogger {set;}
+member NVelocity.Util.Introspection.UberspectImpl+VelGetterImpl :: ctor (NVelocity.Runtime.Parser.Node.AbstractExecutor abstractExecutor)
+member NVelocity.Util.Introspection.UberspectImpl+VelGetterImpl :: method System.Object Invoke(System.Object o)
+member NVelocity.Util.Introspection.UberspectImpl+VelGetterImpl :: property System.Boolean Cacheable {get;}
+member NVelocity.Util.Introspection.UberspectImpl+VelGetterImpl :: property System.String MethodName {get;}
+member NVelocity.Util.Introspection.UberspectImpl+VelMethodImpl :: ctor (System.Reflection.MethodInfo methodInfo)
+member NVelocity.Util.Introspection.UberspectImpl+VelMethodImpl :: method System.Object Invoke(System.Object o,System.Object[] parameters)
+member NVelocity.Util.Introspection.UberspectImpl+VelMethodImpl :: property System.Boolean Cacheable {get;}
+member NVelocity.Util.Introspection.UberspectImpl+VelMethodImpl :: property System.String MethodName {get;}
+member NVelocity.Util.Introspection.UberspectImpl+VelMethodImpl :: property System.Type ReturnType {get;}
+member NVelocity.Util.Introspection.UberspectImpl+VelSetterImpl :: ctor (NVelocity.Util.Introspection.IVelMethod velMethod)
+member NVelocity.Util.Introspection.UberspectImpl+VelSetterImpl :: ctor (NVelocity.Util.Introspection.IVelMethod velMethod,System.String key)
+member NVelocity.Util.Introspection.UberspectImpl+VelSetterImpl :: method System.Object Invoke(System.Object o,System.Object value)
+member NVelocity.Util.Introspection.UberspectImpl+VelSetterImpl :: property System.Boolean Cacheable {get;}
+member NVelocity.Util.Introspection.UberspectImpl+VelSetterImpl :: property System.String MethodName {get;}
+member NVelocity.Util.Introspection.UberspectLoggable :: property NVelocity.Runtime.IRuntimeLogger RuntimeLogger {set;}
+member NVelocity.Util.SimplePool<T> :: ctor (System.Int32 max)
+member NVelocity.Util.SimplePool<T> :: method System.Object get()
+member NVelocity.Util.SimplePool<T> :: method System.Void put(T o)
+member NVelocity.Util.SimplePool<T> :: property System.Int32 Maximum {get;}
+member NVelocity.Util.StringUtils :: ctor ()
+member NVelocity.Util.StringUtils :: method static System.String FileContentsToString(System.String file)
+member NVelocity.Util.StringUtils :: method static System.String FirstLetterCaps(System.String data)
+member NVelocity.Util.StringUtils :: method static System.String NormalizePath(System.String path)
+member NVelocity.VelocityContext :: ctor ()
+member NVelocity.VelocityContext :: ctor (NVelocity.Context.IContext innerContext)
+member NVelocity.VelocityContext :: ctor (System.Collections.Hashtable context)
+member NVelocity.VelocityContext :: ctor (System.Collections.Hashtable context,NVelocity.Context.IContext innerContext)
+member NVelocity.VelocityContext :: method virtual System.Boolean InternalContainsKey(System.Object key)
+member NVelocity.VelocityContext :: method virtual System.Object InternalGet(System.String key)
+member NVelocity.VelocityContext :: method virtual System.Object InternalPut(System.String key,System.Object value)
+member NVelocity.VelocityContext :: method virtual System.Object InternalRemove(System.Object key)
+member NVelocity.VelocityContext :: method virtual System.Object[] InternalGetKeys()
+member NVelocity.VelocityContext :: property System.Int32 Count {get;}
+type abstract class NVelocity.Context.AbstractContext : NVelocity.Context.InternalContextBase,NVelocity.Context.IContext
+type abstract class NVelocity.Runtime.Directive.AbstractForeachSection : NVelocity.Runtime.Directive.Directive,NVelocity.Runtime.Directive.IForeachSection
+type abstract class NVelocity.Runtime.Directive.Directive
+type abstract class NVelocity.Runtime.Parser.Node.AbstractExecutor
+type abstract class NVelocity.Runtime.Resource.Loader.ResourceLoader
+type abstract class NVelocity.Runtime.Resource.Resource
+type abstract class NVelocity.Runtime.Visitor.BaseVisitor : NVelocity.Runtime.Parser.Node.IParserVisitor
+type abstract class NVelocity.Util.Introspection.IntrospectorBase
+type class Commons.Collections.CollectionsUtil
+type class Commons.Collections.ExtendedProperties : System.Collections.Hashtable
+type class Commons.Collections.KeyedListEnumerator : System.Collections.IDictionaryEnumerator
+type class Commons.Collections.LRUMap : System.Collections.IDictionary
+type class Commons.Collections.StringTokenizer
+type class NVelocity.App.Events.EventCartridge
+type class NVelocity.App.Events.MethodExceptionEventArgs : System.EventArgs
+type class NVelocity.App.Events.NullSetEventArgs : System.EventArgs
+type class NVelocity.App.Events.ReferenceInsertionEventArgs : System.EventArgs
+type class NVelocity.App.FieldMethodizer
+type class NVelocity.App.Tools.VelocityFormatter
+type class NVelocity.App.Tools.VelocityFormatter+VelocityAlternator
+type class NVelocity.App.Tools.VelocityFormatter+VelocityAutoAlternator : NVelocity.App.Tools.VelocityFormatter+VelocityAlternator
+type class NVelocity.App.Velocity
+type class NVelocity.App.VelocityEngine
+type class NVelocity.Context.InternalContextAdapterImpl : NVelocity.Context.IInternalContextAdapter
+type class NVelocity.Context.InternalContextAdapterImplEnumerator : System.Collections.IDictionaryEnumerator
+type class NVelocity.Context.InternalContextBase : NVelocity.Context.IInternalEventContext,NVelocity.Context.IInternalHousekeepingContext
+type class NVelocity.Context.VMContext : NVelocity.Context.IInternalContextAdapter
+type class NVelocity.Exception.MethodInvocationException : NVelocity.Exception.VelocityException
+type class NVelocity.Exception.ParseErrorException : NVelocity.Exception.VelocityException
+type class NVelocity.Exception.ResourceNotFoundException : NVelocity.Exception.VelocityException
+type class NVelocity.Exception.VelocityException : System.Exception
+type class NVelocity.Runtime.Directive.BlockComponent : NVelocity.Runtime.Directive.Directive
+type class NVelocity.Runtime.Directive.Break : NVelocity.Runtime.Directive.Directive
+type class NVelocity.Runtime.Directive.BreakException : System.Exception
+type class NVelocity.Runtime.Directive.Component : NVelocity.Runtime.Directive.Directive
+type class NVelocity.Runtime.Directive.DirectiveManager : NVelocity.Runtime.Directive.IDirectiveManager
+type class NVelocity.Runtime.Directive.Foreach : NVelocity.Runtime.Directive.Directive
+type class NVelocity.Runtime.Directive.ForeachAfterAllSection : NVelocity.Runtime.Directive.AbstractForeachSection
+type class NVelocity.Runtime.Directive.ForeachAfterSection : NVelocity.Runtime.Directive.AbstractForeachSection
+type class NVelocity.Runtime.Directive.ForeachBeforeAllSection : NVelocity.Runtime.Directive.AbstractForeachSection
+type class NVelocity.Runtime.Directive.ForeachBeforeSection : NVelocity.Runtime.Directive.AbstractForeachSection
+type class NVelocity.Runtime.Directive.ForeachBetweenSection : NVelocity.Runtime.Directive.AbstractForeachSection
+type class NVelocity.Runtime.Directive.ForeachEachSection : NVelocity.Runtime.Directive.AbstractForeachSection
+type class NVelocity.Runtime.Directive.ForeachEvenSection : NVelocity.Runtime.Directive.AbstractForeachSection
+type class NVelocity.Runtime.Directive.ForeachNoDataSection : NVelocity.Runtime.Directive.AbstractForeachSection
+type class NVelocity.Runtime.Directive.ForeachOddSection : NVelocity.Runtime.Directive.AbstractForeachSection
+type class NVelocity.Runtime.Directive.Include : NVelocity.Runtime.Directive.Directive
+type class NVelocity.Runtime.Directive.Literal : NVelocity.Runtime.Directive.Directive
+type class NVelocity.Runtime.Directive.Macro : NVelocity.Runtime.Directive.Directive
+type class NVelocity.Runtime.Directive.Parse : NVelocity.Runtime.Directive.Directive
+type class NVelocity.Runtime.Directive.ParseDirectiveException : System.Exception
+type class NVelocity.Runtime.Directive.VMProxyArg
+type class NVelocity.Runtime.Directive.VelocimacroProxy : NVelocity.Runtime.Directive.Directive
+type class NVelocity.Runtime.Exception.NodeException : System.Exception
+type class NVelocity.Runtime.Exception.ReferenceException : System.Exception
+type class NVelocity.Runtime.Log.LogManager
+type class NVelocity.Runtime.Log.NullLogSystem : NVelocity.Runtime.Log.ILogSystem
+type class NVelocity.Runtime.Parser.Node.ASTAddNode : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTAndNode : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTAssignment : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTBlock : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTComment : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTDirective : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTDivNode : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTEQNode : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTElseIfStatement : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTElseStatement : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTEscape : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTEscapedDirective : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTExpression : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTFalse : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTGENode : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTGTNode : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTIdentifier : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTIfStatement : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTIncludeStatement : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTIntegerRange : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTLENode : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTLTNode : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTMap : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTMethod : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTModNode : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTMulNode : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTNENode : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTNotNode : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTNumberLiteral : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTObjectArray : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTOrNode : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTParameters : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTReference : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTSetDirective : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTStringLiteral : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTSubtractNode : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTText : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTTrue : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTVariable : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTWord : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.ASTprocess : NVelocity.Runtime.Parser.Node.SimpleNode
+type class NVelocity.Runtime.Parser.Node.BooleanPropertyExecutor : NVelocity.Runtime.Parser.Node.PropertyExecutor
+type class NVelocity.Runtime.Parser.Node.EnumValueExecutor : NVelocity.Runtime.Parser.Node.AbstractExecutor
+type class NVelocity.Runtime.Parser.Node.GetExecutor : NVelocity.Runtime.Parser.Node.AbstractExecutor
+type class NVelocity.Runtime.Parser.Node.MathUtil
+type class NVelocity.Runtime.Parser.Node.NodeUtils
+type class NVelocity.Runtime.Parser.Node.ObjectComparer : System.Collections.IComparer
+type class NVelocity.Runtime.Parser.Node.PropertyExecutor : NVelocity.Runtime.Parser.Node.AbstractExecutor
+type class NVelocity.Runtime.Parser.Node.SimpleNode : NVelocity.Runtime.Parser.Node.INode
+type class NVelocity.Runtime.Parser.ParseException : System.Exception
+type class NVelocity.Runtime.Parser.Parser
+type class NVelocity.Runtime.Parser.ParserConstants
+type class NVelocity.Runtime.Parser.ParserTokenManager : NVelocity.Runtime.Parser.ParserConstants
+type class NVelocity.Runtime.Parser.ParserTreeConstants
+type class NVelocity.Runtime.Parser.Token
+type class NVelocity.Runtime.Parser.TokenMgrError : System.ApplicationException
+type class NVelocity.Runtime.Resource.ContentResource : NVelocity.Runtime.Resource.Resource
+type class NVelocity.Runtime.Resource.Loader.AssemblyRelativeResourceLoader : NVelocity.Runtime.Resource.Loader.ResourceLoader
+type class NVelocity.Runtime.Resource.Loader.AssemblyResourceLoader : NVelocity.Runtime.Resource.Loader.ResourceLoader
+type class NVelocity.Runtime.Resource.Loader.FileResourceLoader : NVelocity.Runtime.Resource.Loader.ResourceLoader
+type class NVelocity.Runtime.Resource.Loader.ResourceLoaderFactory
+type class NVelocity.Runtime.Resource.ResourceCacheImpl : NVelocity.Runtime.Resource.ResourceCache
+type class NVelocity.Runtime.Resource.ResourceFactory
+type class NVelocity.Runtime.Resource.ResourceManagerImpl : NVelocity.Runtime.Resource.IResourceManager
+type class NVelocity.Runtime.RuntimeException : System.Exception
+type class NVelocity.Runtime.RuntimeInstance : NVelocity.Runtime.IRuntimeServices
+type class NVelocity.Runtime.RuntimeSingleton
+type class NVelocity.Runtime.VelocimacroFactory
+type class NVelocity.Runtime.VelocimacroManager
+type class NVelocity.Runtime.Visitor.NodeViewMode : NVelocity.Runtime.Visitor.BaseVisitor
+type class NVelocity.Runtime.Visitor.VMReferenceMungeVisitor : NVelocity.Runtime.Visitor.BaseVisitor
+type class NVelocity.SupportClass
+type class NVelocity.SupportClass+DateTimeFormatManager
+type class NVelocity.SupportClass+DateTimeFormatManager+DateTimeFormatHashTable : System.Collections.Hashtable
+type class NVelocity.SupportClass+TextNumberFormat
+type class NVelocity.Template : NVelocity.Runtime.Resource.Resource
+type class NVelocity.Tool.DataInfo : NVelocity.Tool.IToolInfo
+type class NVelocity.Tool.ToolLoader
+type class NVelocity.Util.Introspection.AmbiguousException : System.Exception
+type class NVelocity.Util.Introspection.ClassMap
+type class NVelocity.Util.Introspection.Info
+type class NVelocity.Util.Introspection.IntrospectionCacheData
+type class NVelocity.Util.Introspection.Introspector : NVelocity.Util.Introspection.IntrospectorBase
+type class NVelocity.Util.Introspection.MethodMap
+type class NVelocity.Util.Introspection.UberspectImpl : NVelocity.Util.Introspection.IUberspect,NVelocity.Util.Introspection.UberspectLoggable
+type class NVelocity.Util.Introspection.UberspectImpl+VelGetterImpl : NVelocity.Util.Introspection.IVelPropertyGet
+type class NVelocity.Util.Introspection.UberspectImpl+VelMethodImpl : NVelocity.Util.Introspection.IVelMethod
+type class NVelocity.Util.Introspection.UberspectImpl+VelSetterImpl : NVelocity.Util.Introspection.IVelPropertySet
+type class NVelocity.Util.StringUtils
+type class NVelocity.VelocityContext : NVelocity.Context.AbstractContext
+type enum NVelocity.Runtime.Directive.DirectiveType
+type enum NVelocity.Runtime.Directive.ForeachSectionEnum
+type enum NVelocity.Runtime.Log.LogLevel
+type enum NVelocity.Runtime.Resource.ResourceType
+type interface Commons.Collections.IOrderedDictionary
+type interface NVelocity.App.Events.EventHandler
+type interface NVelocity.Context.IContext
+type interface NVelocity.Context.IInternalContextAdapter : NVelocity.Context.IContext,NVelocity.Context.IInternalEventContext,NVelocity.Context.IInternalHousekeepingContext,NVelocity.Context.IInternalWrapperContext,System.Collections.IDictionary
+type interface NVelocity.Context.IInternalEventContext
+type interface NVelocity.Context.IInternalHousekeepingContext
+type interface NVelocity.Context.IInternalWrapperContext
+type interface NVelocity.IDuck
+type interface NVelocity.Runtime.Directive.IDirectiveManager
+type interface NVelocity.Runtime.Directive.IForeachSection
+type interface NVelocity.Runtime.IRuntimeLogger
+type interface NVelocity.Runtime.IRuntimeServices : NVelocity.Runtime.IRuntimeLogger
+type interface NVelocity.Runtime.Log.ILogSystem
+type interface NVelocity.Runtime.Parser.ICharStream
+type interface NVelocity.Runtime.Parser.Node.INode
+type interface NVelocity.Runtime.Parser.Node.IParserVisitor
+type interface NVelocity.Runtime.Resource.IResourceManager
+type interface NVelocity.Runtime.Resource.ResourceCache
+type interface NVelocity.Tool.IToolInfo
+type interface NVelocity.Util.Introspection.IUberspect
+type interface NVelocity.Util.Introspection.IVelMethod
+type interface NVelocity.Util.Introspection.IVelPropertyGet
+type interface NVelocity.Util.Introspection.IVelPropertySet
+type interface NVelocity.Util.Introspection.UberspectLoggable
+type sealed class NVelocity.Runtime.Parser.VelocityCharStream : NVelocity.Runtime.Parser.ICharStream
+type sealed class NVelocity.Util.SimplePool<T>
+type sealed delegate NVelocity.App.Events.NullSetEventHandler : System.MulticastDelegate
+type struct NVelocity.Runtime.RuntimeConstants

@@ -1,0 +1,7 @@
+## Extracted from Castle MonoRail 2 scaffold Templates/confirm.vm.
+## Copyright 2004-2011 Castle Project; Apache License 2.0.
+#if($useModelName)
+$Form.FormTag("%{action='remove${model.Type.Name}'}")
+#else
+$Form.FormTag("%{action='remove'}")
+#end

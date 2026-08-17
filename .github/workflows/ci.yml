@@ -1,0 +1,90 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    name: ${{ matrix.os }} / .NET ${{ matrix.dotnet }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            dotnet: 8.0.x
+            framework: net8.0
+          - os: windows-latest
+            dotnet: 8.0.x
+            framework: net8.0
+          - os: ubuntu-latest
+            dotnet: 10.0.x
+            framework: net10.0
+          - os: windows-latest
+            dotnet: 10.0.x
+            framework: net10.0
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: ${{ matrix.dotnet }}
+
+      - name: Build and test
+        shell: pwsh
+        run: >-
+          dotnet test NVelocity.sln
+          --configuration Release
+          --nologo
+          -p:TargetFrameworkOverride=${{ matrix.framework }}
+
+  compatibility-gates:
+    name: Parser and public API gates
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Verify parser provenance and generated reference
+        shell: pwsh
+        run: ./tools/parser/regenerate-parser.ps1
+
+      - name: Verify public API baseline
+        shell: pwsh
+        run: >-
+          dotnet run
+          --project tools/PublicApiSnapshot/PublicApiSnapshot.csproj
+          --configuration Release
+          --
+          --verify eng/PublicApiBaseline.txt
+
+      - name: Check formatting errors
+        shell: pwsh
+        run: |
+          $head = '${{ github.sha }}'
+          if ('${{ github.event_name }}' -eq 'pull_request') {
+            $base = '${{ github.event.pull_request.base.sha }}'
+          } elseif ('${{ github.event.before }}' -and '${{ github.event.before }}' -notmatch '^0+$') {
+            $base = '${{ github.event.before }}'
+          } else {
+            $base = git merge-base $head 'origin/${{ github.event.repository.default_branch }}'
+          }
+          if (-not $base) {
+            throw 'Unable to determine the base revision for git diff --check.'
+          }
+          git diff --check "$base..$head"
+          if ($LASTEXITCODE -ne 0) {
+            throw "git diff --check failed for $base..$head."
+          }

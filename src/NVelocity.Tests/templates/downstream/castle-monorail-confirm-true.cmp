@@ -1,0 +1,1 @@
+$Form.FormTag("%{action='remove${model.Type.Name}'}")
