@@ -1,1 +1,4 @@
 * text=auto
+src/NVelocity.Tests/templates/downstream/generic/*.vtl text eol=lf
+src/NVelocity.Tests/templates/downstream/generic/*.expected text eol=lf
+src/NVelocity.Tests/templates/downstream/generic/manifest.json text eol=lf

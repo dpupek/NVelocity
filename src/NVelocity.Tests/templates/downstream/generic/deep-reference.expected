@@ -1,0 +1,8 @@
+Account=A-100
+Organization=Northwind Training
+AttributeDescription=Preferred color
+AttributeValue=Blue
+PrimaryGroup=Editors
+GroupCount=2
+GroupReadOnly=False
+AssignmentState=Complete

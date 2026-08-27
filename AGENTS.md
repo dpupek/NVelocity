@@ -40,6 +40,16 @@ port of Apache Velocity.
 
 - Add focused unit tests for every parser or evaluator change and fixture tests
   for exact rendered output, including whitespace where relevant.
+- Structure new compatibility tests as AAAA: Arrange the independent inputs,
+  Assert meaningful preconditions, Act through the public behavior under test,
+  then Assert exact results and observable side effects. Do not use a
+  tautological precondition merely to fill the first Assert phase.
+- Keep expected output independent from the engine invocation. Store longer
+  baselines in reviewed fixture files or use explicit literals; never generate
+  the expected value with the code path being tested.
+- Use generic, sanitized names for downstream-consumer fixtures. Preserve
+  relevant syntax, object-graph shapes, whitespace, line endings, and fixture
+  hashes without carrying application or customer identifiers into this repo.
 - For conditional changes, cover true/false/null values, `&&`/`||` short
   circuiting, nesting, `#elseif`, side-effecting references, and legacy
   template fixtures.

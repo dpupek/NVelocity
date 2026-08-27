@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Path": "control-flow.vtl",
+      "Sha256": "DA60B43943457D0CE4A1935927ADB0204D47AC9040C586540AC444911A3FAD0E",
+      "Purpose": "Synthetic conditional, property, collection-count, and foreach interaction fixture"
+    },
+    {
+      "Path": "deep-reference.expected",
+      "Sha256": "72454D39F1D45A6AABECC839F35D39D62C6DCE8247E1AE82F02E1EE9A93BC9CC",
+      "Purpose": "Exact populated output for the deep-reference fixture"
+    },
+    {
+      "Path": "deep-reference.vtl",
+      "Sha256": "2C4501C64A736901DB9C03620A2171970EF1708111CDA3F107DECC4E83DCE659",
+      "Purpose": "Sanitized production-shaped POCO and IDictionary traversal fixture"
+    },
+    {
+      "Path": "time-values.expected",
+      "Sha256": "B587D610B4DA7C4839EDECC3F62F26A21C25AD12667727D73CAE2152D1317C3B",
+      "Purpose": "Exact deterministic JSON text for the time-value fixture"
+    },
+    {
+      "Path": "time-values.vtl",
+      "Sha256": "68B64AED4D9472282C4E0865A1E8255DDDA9015C8D95E11AB9442A9C9A279314",
+      "Purpose": "Sanitized production-shaped nested time-property fixture"
+    }
+  ]
+}

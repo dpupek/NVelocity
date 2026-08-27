@@ -10,6 +10,33 @@ default compatibility contract.
 Do not mark a language or performance item complete until its acceptance
 criteria and the required regression coverage are complete.
 
+## Selective donor intake
+
+External NVelocity implementations are design and test references, not merge
+bases. Port individual ideas only after checking them against the legacy output
+fixtures and public-API baseline.
+
+- [x] Inventory the Castle fork network and separate code-bearing forks from
+      documentation-only or application-specific forks.
+- [x] Use
+      [IronVelocity](https://github.com/afscrome/IronVelocity) as a grammar,
+      architecture, and test oracle for additive syntax and Castle extended
+      `#foreach` sections, not as a replacement parser or runtime.
+- [x] Treat
+      [Telligent/NVelocity](https://github.com/Telligent/NVelocity) as a
+      selective performance donor; do not import its public-API removals,
+      dynamic-object subsystem, exception changes, or changed loop semantics.
+- [x] Add exact legacy tests for Castle extended `#foreach` sections and for
+      standalone `IEnumerator` inputs before evaluating donor loop changes.
+- [x] Characterize missing-reference calls to non-nullable and nullable value
+      type parameters before considering
+      [Telligent's changed dispatch rules](https://github.com/Telligent/NVelocity/commit/455f600d14181563d7725e54fcaef3a3fc690775).
+- [ ] Design a default-off reflected-member restriction informed by
+      [carlmon/NVelocity](https://github.com/carlmon/NVelocity/commit/07a91b522a333eb4dbd89adffd3880c69eb35388),
+      preserving existing reflection access in the default profile.
+- [ ] Keep source attribution when adapting externally licensed tests or code,
+      and document the donor commit beside any non-trivial port.
+
 ## Milestone 0 — Establish a trustworthy baseline
 
 - [x] Make the test project runnable on a supported .NET test host without
@@ -21,6 +48,12 @@ criteria and the required regression coverage are complete.
       including whitespace-sensitive templates.
 - [x] Include existing repository templates and representative downstream
       templates where they can be shared safely.
+- [x] Add a sanitized, generically named downstream corpus with immutable
+      hashes, independent exact-output fixtures, deep mixed-object traversal,
+      control-flow side-effect checks, and evaluation-overload parity.
+- [x] Independently verify the sanitized corpus baselines against the
+      published NVelocity 1.2.0 package before calling them an
+      external-version oracle.
 - [x] Add a public-API compatibility check or baseline and document its update
       procedure.
 
@@ -80,13 +113,24 @@ tests before any Velocity-2-style truthiness is introduced.
 **Exit criteria:** enhanced truthiness is useful, explicit, tested, and cannot
 silently change an existing application's default output.
 
-## Milestone 4 — Small additive conditional syntax improvements
+## Milestone 4 — Small additive syntax and loop improvements
 
 - [ ] Specify the supported Velocity-2-inspired syntax subset before coding.
-- [ ] Evaluate word-form operators: `eq`, `ne`, `gt`, `ge`, `lt`, `le`, and
-      `not`.
-- [ ] Evaluate braced conditional directives such as `#{else}` where they do
-      not alter parsing of valid legacy templates.
+- [ ] Evaluate
+      [word-form operators](https://github.com/castleproject/NVelocity/issues/7):
+      `eq`, `ne`, `gt`, `ge`, `lt`, `le`, and `not`.
+- [ ] Evaluate
+      [braced conditional directives](https://github.com/castleproject/NVelocity/issues/15)
+      such as `#{else}` where they do not alter parsing of valid legacy
+      templates.
+- [ ] Evaluate bracket indexing and `#[[...]]#` unparsed blocks using Apache
+      Velocity as the behavioral oracle and IronVelocity as a secondary parser
+      and test reference; retain the reported
+      [unparsed-content case](https://github.com/castleproject/NVelocity/issues/20).
+- [ ] Evaluate
+      [`$foreach.hasNext`](https://github.com/castleproject/NVelocity/issues/17)
+      or equivalent loop metadata while retaining `$velocityCount`, standalone
+      `IEnumerator` support, and Castle extended loop sections.
 - [ ] For each approved syntax item, add parser, renderer, negative, and
       legacy-ambiguity tests.
 - [ ] Update the parser grammar and regenerate the parser artifacts.
@@ -105,6 +149,14 @@ legacy fixture regressions.
       results with the benchmark source.
 - [ ] Profile before changing parser, AST, caching, reflection, or resource
       loading code.
+- [ ] Benchmark an
+      [allocation-free internal method-cache key](https://github.com/Telligent/NVelocity/commit/38ced3b40a0fddcf92fdd429c3c8027712b0c9fb)
+      against the existing concatenated-string key; preserve ordinal
+      case-insensitive lookup and null-argument distinctions.
+- [ ] Benchmark
+      [preprocessing Castle `#foreach` section boundaries](https://github.com/Telligent/NVelocity/commit/bd67f016850bfa7bdf60cb1244fe0470c012771b)
+      during directive initialization; preserve exact output, public types,
+      `IDictionary`, `IEnumerable`, and standalone `IEnumerator` behavior.
 - [ ] Prioritize improvements that do not alter template evaluation count,
       method dispatch, exceptions, logs, or public API.
 - [ ] For every accepted optimization, add a behavioral regression test and
@@ -122,6 +174,10 @@ optimization preserves the compatibility baseline.
 - [ ] Review the legacy fixture diff; no unapproved differences remain.
 - [ ] Review configuration defaults and upgrade notes for compatibility risks.
 - [ ] Update `Changes.txt`, VTL support documentation, and migration notes.
+- [ ] Apply the intent of
+      [Castle PR #22](https://github.com/castleproject/NVelocity/pull/22) by
+      replacing deprecated `PackageLicenseUrl` metadata with the canonical,
+      case-sensitive `Apache-2.0` NuGet license expression.
 - [ ] Verify package metadata, signing, and the `netstandard2.0` package
       output.
 - [ ] Perform a final public-API and package-consumption smoke test.

@@ -1,0 +1,1 @@
+Name=$subscriber.Name|Role=$subscriber.Profile.Role|GroupCount=$subscriber.Groups.Count|#if($subscriber.Enabled)active#else inactive#end|Groups=#foreach($group in $subscriber.Groups)$group,#end
